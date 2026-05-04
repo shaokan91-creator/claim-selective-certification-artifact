@@ -1,0 +1,199 @@
+{
+  "split_dir": "data/eval_slices/source_url_and_evidence_text_novel",
+  "dev": {
+    "vanilla_answer": {
+      "uccr_micro": 0.24390243902439024,
+      "uccr_macro": 0.24390243902439024,
+      "pau_micro": 0.7564102564102564,
+      "pau_macro": 0.7195121951219512,
+      "precision": 0.9512195121951219,
+      "recall": 1.0,
+      "f1": 0.975,
+      "action_accuracy": 0.3902439024390244,
+      "num_samples": 82,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "binary_answer_abstain": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.7564102564102564,
+      "pau_macro": 0.7195121951219512,
+      "precision": 0.9516129032258065,
+      "recall": 0.7564102564102564,
+      "f1": 0.8428571428571429,
+      "action_accuracy": 0.3780487804878049,
+      "num_samples": 82,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "verifier_only": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.7564102564102564,
+      "pau_macro": 0.7195121951219512,
+      "precision": 0.9516129032258065,
+      "recall": 0.7564102564102564,
+      "f1": 0.8428571428571429,
+      "action_accuracy": 0.3780487804878049,
+      "num_samples": 82,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "citation_only": {
+      "uccr_micro": 0.24390243902439024,
+      "uccr_macro": 0.24390243902439024,
+      "pau_micro": 0.7564102564102564,
+      "pau_macro": 0.7195121951219512,
+      "precision": 0.9512195121951219,
+      "recall": 1.0,
+      "f1": 0.975,
+      "action_accuracy": 0.3902439024390244,
+      "num_samples": 82,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "pragaura_style_proxy": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.9512195121951219,
+      "precision": 0.975,
+      "recall": 1.0,
+      "f1": 0.9873417721518987,
+      "action_accuracy": 0.3902439024390244,
+      "num_samples": 82,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "claim_selective_nli_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.7948717948717948,
+      "pau_macro": 0.7560975609756098,
+      "precision": 0.9538461538461539,
+      "recall": 0.7948717948717948,
+      "f1": 0.8671328671328672,
+      "action_accuracy": 0.5487804878048781,
+      "num_samples": 82,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_learned_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.9102564102564102,
+      "pau_macro": 0.8658536585365854,
+      "precision": 0.9594594594594594,
+      "recall": 0.9102564102564102,
+      "f1": 0.9342105263157894,
+      "action_accuracy": 0.6341463414634146,
+      "num_samples": 82,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_full": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.9512195121951219,
+      "precision": 0.975,
+      "recall": 1.0,
+      "f1": 0.9873417721518987,
+      "action_accuracy": 0.7804878048780488,
+      "num_samples": 82,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    }
+  },
+  "test_regression": {
+    "vanilla_answer": {
+      "uccr_micro": 0.19230769230769232,
+      "uccr_macro": 0.19230769230769232,
+      "pau_micro": 0.782608695652174,
+      "pau_macro": 0.6923076923076923,
+      "precision": 0.8846153846153846,
+      "recall": 1.0,
+      "f1": 0.9387755102040816,
+      "action_accuracy": 0.3974358974358974,
+      "num_samples": 78,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "binary_answer_abstain": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.7681159420289855,
+      "pau_macro": 0.6794871794871795,
+      "precision": 0.8548387096774194,
+      "recall": 0.7681159420289855,
+      "f1": 0.8091603053435115,
+      "action_accuracy": 0.38461538461538464,
+      "num_samples": 78,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "verifier_only": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.7681159420289855,
+      "pau_macro": 0.6794871794871795,
+      "precision": 0.8548387096774194,
+      "recall": 0.7681159420289855,
+      "f1": 0.8091603053435115,
+      "action_accuracy": 0.38461538461538464,
+      "num_samples": 78,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "citation_only": {
+      "uccr_micro": 0.19230769230769232,
+      "uccr_macro": 0.19230769230769232,
+      "pau_micro": 0.782608695652174,
+      "pau_macro": 0.6923076923076923,
+      "precision": 0.8846153846153846,
+      "recall": 1.0,
+      "f1": 0.9387755102040816,
+      "action_accuracy": 0.3974358974358974,
+      "num_samples": 78,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "pragaura_style_proxy": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.927536231884058,
+      "pau_macro": 0.8205128205128205,
+      "precision": 0.9411764705882353,
+      "recall": 0.927536231884058,
+      "f1": 0.9343065693430658,
+      "action_accuracy": 0.358974358974359,
+      "num_samples": 78,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "claim_selective_nli_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.855072463768116,
+      "pau_macro": 0.7564102564102564,
+      "precision": 0.8676470588235294,
+      "recall": 0.855072463768116,
+      "f1": 0.8613138686131386,
+      "action_accuracy": 0.48717948717948717,
+      "num_samples": 78,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_learned_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.9565217391304348,
+      "pau_macro": 0.8461538461538461,
+      "precision": 0.9041095890410958,
+      "recall": 0.9565217391304348,
+      "f1": 0.9295774647887325,
+      "action_accuracy": 0.5769230769230769,
+      "num_samples": 78,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_full": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.8846153846153846,
+      "precision": 0.92,
+      "recall": 1.0,
+      "f1": 0.9583333333333334,
+      "action_accuracy": 0.7692307692307693,
+      "num_samples": 78,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    }
+  }
+}

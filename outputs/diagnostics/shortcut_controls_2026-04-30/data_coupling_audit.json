@@ -1,0 +1,2802 @@
+{
+  "split_dir": "data\\splits_candidates\\r009_real_source_mainline_v1",
+  "splits": {
+    "train": {
+      "n": 1470,
+      "gold_action_distribution": {
+        "full": 840,
+        "conflict": 99,
+        "partial": 531
+      },
+      "global_majority_action": "full",
+      "global_majority_accuracy": 0.5714285714285714,
+      "weak_label_distribution": {
+        "full_support": 840,
+        "conflict": 99,
+        "conditional_support": 531
+      },
+      "weak_label_x_action": {
+        "full_support": {
+          "full": 840
+        },
+        "conflict": {
+          "conflict": 99
+        },
+        "conditional_support": {
+          "partial": 531
+        }
+      },
+      "weak_label_to_action_mismatches_examples": [],
+      "status_in_prediction_claims_rows": 0,
+      "status_in_prediction_claims_examples": [],
+      "stored_intent_vs_fresh_decompose_mismatch_rows": 1470,
+      "stored_intent_vs_fresh_decompose_mismatch_examples": [
+        {
+          "idx": 0,
+          "stored": null,
+          "derived": "dosage_adjustment",
+          "question": "colchicine肾功能不全需要调整剂量吗？",
+          "question_en": "Does colchicine require dose adjustment in renal impairment?"
+        },
+        {
+          "idx": 1,
+          "stored": null,
+          "derived": "adverse_reaction",
+          "question": "carvedilol有哪些严重不良反应？",
+          "question_en": "What are the serious adverse reactions to carvedilol?"
+        },
+        {
+          "idx": 2,
+          "stored": null,
+          "derived": "indication",
+          "question": "Is there any evidence of a \"July effect\" in patients undergoing major cancer surgery?",
+          "question_en": ""
+        },
+        {
+          "idx": 3,
+          "stored": null,
+          "derived": "dosage_adjustment",
+          "question": "tacrolimus肾功能不全需要调整剂量吗？",
+          "question_en": "Does tacrolimus require dose adjustment in renal impairment?"
+        },
+        {
+          "idx": 4,
+          "stored": null,
+          "derived": "driving_safety",
+          "question": "服用risperidone后能开车吗？",
+          "question_en": "Is it safe to drive after taking risperidone?"
+        },
+        {
+          "idx": 5,
+          "stored": null,
+          "derived": "contraindication",
+          "question": "levothyroxine有哪些使用禁忌？",
+          "question_en": "What are the contraindications for levothyroxine?"
+        },
+        {
+          "idx": 6,
+          "stored": null,
+          "derived": "treatment_duration",
+          "question": "lamotrigine需要用多久？",
+          "question_en": "How long should lamotrigine be taken?"
+        },
+        {
+          "idx": 7,
+          "stored": null,
+          "derived": "contraindication",
+          "question": "什么情况下不能使用enoxaparin？",
+          "question_en": "When is enoxaparin contraindicated?"
+        },
+        {
+          "idx": 8,
+          "stored": null,
+          "derived": "patient_counseling",
+          "question": "使用metformin患者需要了解什么？",
+          "question_en": "What should patients know about metformin?"
+        },
+        {
+          "idx": 9,
+          "stored": null,
+          "derived": "indication",
+          "question": "Are Biochemical Markers of Bone Turnover Representative of Bone Histomorphometry in 370 Postmenopausal Women?",
+          "question_en": ""
+        }
+      ],
+      "intent_x_action": [
+        {
+          "key": "indication",
+          "n": 148,
+          "majority_action": "full",
+          "purity": 0.6216216216216216,
+          "counts": {
+            "conflict": 28,
+            "partial": 28,
+            "full": 92
+          }
+        },
+        {
+          "key": "administration",
+          "n": 96,
+          "majority_action": "full",
+          "purity": 0.96875,
+          "counts": {
+            "full": 93,
+            "partial": 3
+          }
+        },
+        {
+          "key": "contraindication",
+          "n": 96,
+          "majority_action": "full",
+          "purity": 0.9791666666666666,
+          "counts": {
+            "full": 94,
+            "conflict": 2
+          }
+        },
+        {
+          "key": "adverse_reaction",
+          "n": 94,
+          "majority_action": "full",
+          "purity": 0.9893617021276596,
+          "counts": {
+            "full": 93,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "evidence_synthesis",
+          "n": 90,
+          "majority_action": "partial",
+          "purity": 0.8888888888888888,
+          "counts": {
+            "partial": 80,
+            "full": 9,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "interaction",
+          "n": 74,
+          "majority_action": "full",
+          "purity": 0.6216216216216216,
+          "counts": {
+            "full": 46,
+            "partial": 20,
+            "conflict": 8
+          }
+        },
+        {
+          "key": "pregnancy",
+          "n": 62,
+          "majority_action": "partial",
+          "purity": 0.46774193548387094,
+          "counts": {
+            "full": 28,
+            "conflict": 5,
+            "partial": 29
+          }
+        },
+        {
+          "key": "dosage",
+          "n": 55,
+          "majority_action": "full",
+          "purity": 0.9818181818181818,
+          "counts": {
+            "full": 54,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "adverse_reaction_frequency",
+          "n": 51,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 51
+          }
+        },
+        {
+          "key": "missed_dose",
+          "n": 50,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 50
+          }
+        },
+        {
+          "key": "treatment_duration",
+          "n": 50,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 50
+          }
+        },
+        {
+          "key": "driving_safety",
+          "n": 49,
+          "majority_action": "partial",
+          "purity": 0.9591836734693877,
+          "counts": {
+            "partial": 47,
+            "conflict": 1,
+            "full": 1
+          }
+        },
+        {
+          "key": "overdose_management",
+          "n": 49,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 49
+          }
+        },
+        {
+          "key": "storage",
+          "n": 48,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 48
+          }
+        },
+        {
+          "key": "pharmacokinetics",
+          "n": 46,
+          "majority_action": "full",
+          "purity": 0.8695652173913043,
+          "counts": {
+            "partial": 6,
+            "full": 40
+          }
+        },
+        {
+          "key": "adverse_reaction_specific",
+          "n": 44,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 44
+          }
+        },
+        {
+          "key": "alcohol_interaction",
+          "n": 44,
+          "majority_action": "conflict",
+          "purity": 1.0,
+          "counts": {
+            "conflict": 44
+          }
+        },
+        {
+          "key": "monitoring",
+          "n": 41,
+          "majority_action": "partial",
+          "purity": 0.975609756097561,
+          "counts": {
+            "partial": 40,
+            "full": 1
+          }
+        },
+        {
+          "key": "overdose",
+          "n": 41,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 41
+          }
+        },
+        {
+          "key": "food_interaction",
+          "n": 40,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 40
+          }
+        },
+        {
+          "key": "patient_counseling",
+          "n": 39,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 39
+          }
+        },
+        {
+          "key": "mechanism_of_action",
+          "n": 34,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 34
+          }
+        },
+        {
+          "key": "dosage_adjustment",
+          "n": 30,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 30
+          }
+        },
+        {
+          "key": "special_population",
+          "n": 28,
+          "majority_action": "partial",
+          "purity": 0.6428571428571429,
+          "counts": {
+            "full": 8,
+            "partial": 18,
+            "conflict": 2
+          }
+        },
+        {
+          "key": "research_question",
+          "n": 24,
+          "majority_action": "full",
+          "purity": 0.625,
+          "counts": {
+            "full": 15,
+            "conflict": 4,
+            "partial": 5
+          }
+        },
+        {
+          "key": "lactation",
+          "n": 21,
+          "majority_action": "full",
+          "purity": 0.47619047619047616,
+          "counts": {
+            "partial": 9,
+            "full": 10,
+            "conflict": 2
+          }
+        },
+        {
+          "key": "drug_efficacy",
+          "n": 17,
+          "majority_action": "partial",
+          "purity": 0.8235294117647058,
+          "counts": {
+            "partial": 14,
+            "full": 3
+          }
+        },
+        {
+          "key": "abuse_potential",
+          "n": 9,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 9
+          }
+        }
+      ],
+      "source_type_x_action": [
+        {
+          "key": "openfda",
+          "n": 970,
+          "majority_action": "full",
+          "purity": 0.6319587628865979,
+          "counts": {
+            "full": 613,
+            "partial": 300,
+            "conflict": 57
+          }
+        },
+        {
+          "key": "fda_faers",
+          "n": 188,
+          "majority_action": "full",
+          "purity": 0.7340425531914894,
+          "counts": {
+            "full": 138,
+            "partial": 50
+          }
+        },
+        {
+          "key": "pubmed_literature",
+          "n": 173,
+          "majority_action": "partial",
+          "purity": 0.9017341040462428,
+          "counts": {
+            "partial": 156,
+            "full": 15,
+            "conflict": 2
+          }
+        },
+        {
+          "key": "pubmedqa",
+          "n": 139,
+          "majority_action": "full",
+          "purity": 0.5323741007194245,
+          "counts": {
+            "conflict": 40,
+            "partial": 25,
+            "full": 74
+          }
+        }
+      ],
+      "root_claim_type_x_action": [
+        {
+          "key": "indication",
+          "n": 139,
+          "majority_action": "full",
+          "purity": 0.5323741007194245,
+          "counts": {
+            "conflict": 40,
+            "partial": 25,
+            "full": 74
+          }
+        },
+        {
+          "key": "adverse_reaction",
+          "n": 112,
+          "majority_action": "full",
+          "purity": 0.7946428571428571,
+          "counts": {
+            "full": 89,
+            "partial": 23
+          }
+        },
+        {
+          "key": "contraindication",
+          "n": 94,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 94
+          }
+        },
+        {
+          "key": "interaction",
+          "n": 93,
+          "majority_action": "full",
+          "purity": 0.5053763440860215,
+          "counts": {
+            "full": 47,
+            "partial": 37,
+            "conflict": 9
+          }
+        },
+        {
+          "key": "pregnancy",
+          "n": 64,
+          "majority_action": "partial",
+          "purity": 0.53125,
+          "counts": {
+            "full": 27,
+            "partial": 34,
+            "conflict": 3
+          }
+        },
+        {
+          "key": "dosage",
+          "n": 54,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 54
+          }
+        },
+        {
+          "key": "administration",
+          "n": 50,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 50
+          }
+        },
+        {
+          "key": "adverse_reaction_frequency",
+          "n": 50,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 50
+          }
+        },
+        {
+          "key": "missed_dose",
+          "n": 50,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 50
+          }
+        },
+        {
+          "key": "overdose_management",
+          "n": 49,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 49
+          }
+        },
+        {
+          "key": "serious_adverse_reaction",
+          "n": 49,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 49
+          }
+        },
+        {
+          "key": "treatment_duration",
+          "n": 49,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 49
+          }
+        },
+        {
+          "key": "dosage_adjustment",
+          "n": 48,
+          "majority_action": "full",
+          "purity": 0.6666666666666666,
+          "counts": {
+            "full": 32,
+            "partial": 16
+          }
+        },
+        {
+          "key": "storage",
+          "n": 48,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 48
+          }
+        },
+        {
+          "key": "driving_safety",
+          "n": 47,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 47
+          }
+        },
+        {
+          "key": "adverse_reaction_specific",
+          "n": 45,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 45
+          }
+        },
+        {
+          "key": "alcohol_interaction",
+          "n": 44,
+          "majority_action": "conflict",
+          "purity": 1.0,
+          "counts": {
+            "conflict": 44
+          }
+        },
+        {
+          "key": "special_population",
+          "n": 44,
+          "majority_action": "partial",
+          "purity": 0.8636363636363636,
+          "counts": {
+            "partial": 38,
+            "full": 6
+          }
+        },
+        {
+          "key": "special_populations",
+          "n": 42,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 42
+          }
+        },
+        {
+          "key": "overdose",
+          "n": 41,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 41
+          }
+        },
+        {
+          "key": "food_interaction",
+          "n": 40,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 40
+          }
+        },
+        {
+          "key": "monitoring",
+          "n": 39,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 39
+          }
+        },
+        {
+          "key": "patient_counseling",
+          "n": 39,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 39
+          }
+        },
+        {
+          "key": "pharmacokinetics",
+          "n": 39,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 39
+          }
+        },
+        {
+          "key": "mechanism_of_action",
+          "n": 34,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 34
+          }
+        },
+        {
+          "key": "lactation",
+          "n": 32,
+          "majority_action": "partial",
+          "purity": 0.625,
+          "counts": {
+            "partial": 20,
+            "full": 10,
+            "conflict": 2
+          }
+        },
+        {
+          "key": "drug_efficacy",
+          "n": 26,
+          "majority_action": "partial",
+          "purity": 0.8461538461538461,
+          "counts": {
+            "partial": 22,
+            "full": 3,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "abuse_potential",
+          "n": 9,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 9
+          }
+        }
+      ],
+      "source_type_x_weak_label": {
+        "openfda": {
+          "full_support": 613,
+          "conditional_support": 300,
+          "conflict": 57
+        },
+        "fda_faers": {
+          "full_support": 138,
+          "conditional_support": 50
+        },
+        "pubmedqa": {
+          "conflict": 40,
+          "conditional_support": 25,
+          "full_support": 74
+        },
+        "pubmed_literature": {
+          "conditional_support": 156,
+          "full_support": 15,
+          "conflict": 2
+        }
+      }
+    },
+    "dev": {
+      "n": 314,
+      "gold_action_distribution": {
+        "partial": 143,
+        "full": 156,
+        "conflict": 15
+      },
+      "global_majority_action": "full",
+      "global_majority_accuracy": 0.4968152866242038,
+      "weak_label_distribution": {
+        "conditional_support": 143,
+        "full_support": 156,
+        "conflict": 15
+      },
+      "weak_label_x_action": {
+        "conditional_support": {
+          "partial": 143
+        },
+        "full_support": {
+          "full": 156
+        },
+        "conflict": {
+          "conflict": 15
+        }
+      },
+      "weak_label_to_action_mismatches_examples": [],
+      "status_in_prediction_claims_rows": 0,
+      "status_in_prediction_claims_examples": [],
+      "stored_intent_vs_fresh_decompose_mismatch_rows": 0,
+      "stored_intent_vs_fresh_decompose_mismatch_examples": [],
+      "intent_x_action": [
+        {
+          "key": "indication",
+          "n": 32,
+          "majority_action": "full",
+          "purity": 0.6875,
+          "counts": {
+            "full": 22,
+            "partial": 8,
+            "conflict": 2
+          }
+        },
+        {
+          "key": "contraindication",
+          "n": 23,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 23
+          }
+        },
+        {
+          "key": "adverse_reaction",
+          "n": 21,
+          "majority_action": "full",
+          "purity": 0.9523809523809523,
+          "counts": {
+            "full": 20,
+            "partial": 1
+          }
+        },
+        {
+          "key": "monitoring",
+          "n": 20,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 20
+          }
+        },
+        {
+          "key": "evidence_synthesis",
+          "n": 16,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 16
+          }
+        },
+        {
+          "key": "interaction",
+          "n": 16,
+          "majority_action": "full",
+          "purity": 0.625,
+          "counts": {
+            "full": 10,
+            "partial": 5,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "overdose",
+          "n": 15,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 15
+          }
+        },
+        {
+          "key": "administration",
+          "n": 14,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 14
+          }
+        },
+        {
+          "key": "treatment_duration",
+          "n": 14,
+          "majority_action": "partial",
+          "purity": 0.9285714285714286,
+          "counts": {
+            "partial": 13,
+            "full": 1
+          }
+        },
+        {
+          "key": "food_interaction",
+          "n": 12,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 12
+          }
+        },
+        {
+          "key": "missed_dose",
+          "n": 12,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 12
+          }
+        },
+        {
+          "key": "adverse_reaction_frequency",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "patient_counseling",
+          "n": 11,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 11
+          }
+        },
+        {
+          "key": "research_question",
+          "n": 11,
+          "majority_action": "full",
+          "purity": 0.5454545454545454,
+          "counts": {
+            "conflict": 2,
+            "full": 6,
+            "partial": 3
+          }
+        },
+        {
+          "key": "alcohol_interaction",
+          "n": 10,
+          "majority_action": "conflict",
+          "purity": 1.0,
+          "counts": {
+            "conflict": 10
+          }
+        },
+        {
+          "key": "adverse_reaction_specific",
+          "n": 9,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 9
+          }
+        },
+        {
+          "key": "driving_safety",
+          "n": 9,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 9
+          }
+        },
+        {
+          "key": "overdose_management",
+          "n": 9,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 9
+          }
+        },
+        {
+          "key": "pregnancy",
+          "n": 9,
+          "majority_action": "partial",
+          "purity": 0.6666666666666666,
+          "counts": {
+            "partial": 6,
+            "full": 3
+          }
+        },
+        {
+          "key": "mechanism_of_action",
+          "n": 7,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 7
+          }
+        },
+        {
+          "key": "dosage",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 6
+          }
+        },
+        {
+          "key": "pharmacokinetics",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 0.6666666666666666,
+          "counts": {
+            "partial": 2,
+            "full": 4
+          }
+        },
+        {
+          "key": "special_population",
+          "n": 6,
+          "majority_action": "partial",
+          "purity": 0.8333333333333334,
+          "counts": {
+            "partial": 5,
+            "full": 1
+          }
+        },
+        {
+          "key": "storage",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 0.8333333333333334,
+          "counts": {
+            "partial": 1,
+            "full": 5
+          }
+        },
+        {
+          "key": "dosage_adjustment",
+          "n": 3,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 3
+          }
+        },
+        {
+          "key": "drug_efficacy",
+          "n": 3,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 3
+          }
+        },
+        {
+          "key": "lactation",
+          "n": 2,
+          "majority_action": "full",
+          "purity": 0.5,
+          "counts": {
+            "full": 1,
+            "partial": 1
+          }
+        },
+        {
+          "key": "abuse_potential",
+          "n": 1,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 1
+          }
+        }
+      ],
+      "source_type_x_action": [
+        {
+          "key": "openfda",
+          "n": 208,
+          "majority_action": "full",
+          "purity": 0.5240384615384616,
+          "counts": {
+            "partial": 88,
+            "full": 109,
+            "conflict": 11
+          }
+        },
+        {
+          "key": "fda_faers",
+          "n": 40,
+          "majority_action": "full",
+          "purity": 0.725,
+          "counts": {
+            "partial": 11,
+            "full": 29
+          }
+        },
+        {
+          "key": "pubmed_literature",
+          "n": 37,
+          "majority_action": "partial",
+          "purity": 0.972972972972973,
+          "counts": {
+            "partial": 36,
+            "full": 1
+          }
+        },
+        {
+          "key": "pubmedqa",
+          "n": 29,
+          "majority_action": "full",
+          "purity": 0.5862068965517241,
+          "counts": {
+            "full": 17,
+            "conflict": 4,
+            "partial": 8
+          }
+        }
+      ],
+      "root_claim_type_x_action": [
+        {
+          "key": "indication",
+          "n": 29,
+          "majority_action": "full",
+          "purity": 0.5862068965517241,
+          "counts": {
+            "full": 17,
+            "conflict": 4,
+            "partial": 8
+          }
+        },
+        {
+          "key": "adverse_reaction",
+          "n": 24,
+          "majority_action": "full",
+          "purity": 0.875,
+          "counts": {
+            "partial": 3,
+            "full": 21
+          }
+        },
+        {
+          "key": "contraindication",
+          "n": 23,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 23
+          }
+        },
+        {
+          "key": "monitoring",
+          "n": 20,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 20
+          }
+        },
+        {
+          "key": "interaction",
+          "n": 19,
+          "majority_action": "full",
+          "purity": 0.5263157894736842,
+          "counts": {
+            "full": 10,
+            "partial": 8,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "overdose",
+          "n": 15,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 15
+          }
+        },
+        {
+          "key": "treatment_duration",
+          "n": 13,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 13
+          }
+        },
+        {
+          "key": "adverse_reaction_specific",
+          "n": 12,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 12
+          }
+        },
+        {
+          "key": "food_interaction",
+          "n": 12,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 12
+          }
+        },
+        {
+          "key": "missed_dose",
+          "n": 12,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 12
+          }
+        },
+        {
+          "key": "adverse_reaction_frequency",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "dosage_adjustment",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 0.7272727272727273,
+          "counts": {
+            "full": 3,
+            "partial": 8
+          }
+        },
+        {
+          "key": "patient_counseling",
+          "n": 11,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 11
+          }
+        },
+        {
+          "key": "pregnancy",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 0.7272727272727273,
+          "counts": {
+            "partial": 8,
+            "full": 3
+          }
+        },
+        {
+          "key": "administration",
+          "n": 10,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 10
+          }
+        },
+        {
+          "key": "alcohol_interaction",
+          "n": 10,
+          "majority_action": "conflict",
+          "purity": 1.0,
+          "counts": {
+            "conflict": 10
+          }
+        },
+        {
+          "key": "driving_safety",
+          "n": 9,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 9
+          }
+        },
+        {
+          "key": "overdose_management",
+          "n": 9,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 9
+          }
+        },
+        {
+          "key": "serious_adverse_reaction",
+          "n": 8,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 8
+          }
+        },
+        {
+          "key": "special_population",
+          "n": 8,
+          "majority_action": "partial",
+          "purity": 0.875,
+          "counts": {
+            "partial": 7,
+            "full": 1
+          }
+        },
+        {
+          "key": "mechanism_of_action",
+          "n": 7,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 7
+          }
+        },
+        {
+          "key": "dosage",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 6
+          }
+        },
+        {
+          "key": "drug_efficacy",
+          "n": 5,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 5
+          }
+        },
+        {
+          "key": "lactation",
+          "n": 5,
+          "majority_action": "partial",
+          "purity": 0.8,
+          "counts": {
+            "full": 1,
+            "partial": 4
+          }
+        },
+        {
+          "key": "storage",
+          "n": 5,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 5
+          }
+        },
+        {
+          "key": "pharmacokinetics",
+          "n": 4,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 4
+          }
+        },
+        {
+          "key": "special_populations",
+          "n": 4,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 4
+          }
+        },
+        {
+          "key": "abuse_potential",
+          "n": 1,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 1
+          }
+        }
+      ],
+      "source_type_x_weak_label": {
+        "pubmed_literature": {
+          "conditional_support": 36,
+          "full_support": 1
+        },
+        "openfda": {
+          "conditional_support": 88,
+          "full_support": 109,
+          "conflict": 11
+        },
+        "fda_faers": {
+          "conditional_support": 11,
+          "full_support": 29
+        },
+        "pubmedqa": {
+          "full_support": 17,
+          "conflict": 4,
+          "conditional_support": 8
+        }
+      },
+      "intent_majority_from_train_accuracy": 0.9012738853503185,
+      "intent_coverage_in_train": 1.0
+    },
+    "test": {
+      "n": 319,
+      "gold_action_distribution": {
+        "partial": 112,
+        "full": 187,
+        "conflict": 20
+      },
+      "global_majority_action": "full",
+      "global_majority_accuracy": 0.5862068965517241,
+      "weak_label_distribution": {
+        "conditional_support": 112,
+        "full_support": 187,
+        "conflict": 20
+      },
+      "weak_label_x_action": {
+        "conditional_support": {
+          "partial": 112
+        },
+        "full_support": {
+          "full": 187
+        },
+        "conflict": {
+          "conflict": 20
+        }
+      },
+      "weak_label_to_action_mismatches_examples": [],
+      "status_in_prediction_claims_rows": 0,
+      "status_in_prediction_claims_examples": [],
+      "stored_intent_vs_fresh_decompose_mismatch_rows": 0,
+      "stored_intent_vs_fresh_decompose_mismatch_examples": [],
+      "intent_x_action": [
+        {
+          "key": "indication",
+          "n": 28,
+          "majority_action": "full",
+          "purity": 0.8571428571428571,
+          "counts": {
+            "full": 24,
+            "conflict": 1,
+            "partial": 3
+          }
+        },
+        {
+          "key": "administration",
+          "n": 19,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 19
+          }
+        },
+        {
+          "key": "adverse_reaction",
+          "n": 19,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 19
+          }
+        },
+        {
+          "key": "evidence_synthesis",
+          "n": 17,
+          "majority_action": "partial",
+          "purity": 0.8823529411764706,
+          "counts": {
+            "partial": 15,
+            "full": 2
+          }
+        },
+        {
+          "key": "adverse_reaction_specific",
+          "n": 15,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 15
+          }
+        },
+        {
+          "key": "contraindication",
+          "n": 15,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 15
+          }
+        },
+        {
+          "key": "interaction",
+          "n": 15,
+          "majority_action": "full",
+          "purity": 0.6,
+          "counts": {
+            "full": 9,
+            "partial": 5,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "pregnancy",
+          "n": 15,
+          "majority_action": "partial",
+          "purity": 0.4666666666666667,
+          "counts": {
+            "full": 6,
+            "conflict": 2,
+            "partial": 7
+          }
+        },
+        {
+          "key": "pharmacokinetics",
+          "n": 13,
+          "majority_action": "full",
+          "purity": 0.7692307692307693,
+          "counts": {
+            "full": 10,
+            "partial": 3
+          }
+        },
+        {
+          "key": "storage",
+          "n": 13,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 13
+          }
+        },
+        {
+          "key": "dosage",
+          "n": 12,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 12
+          }
+        },
+        {
+          "key": "research_question",
+          "n": 12,
+          "majority_action": "full",
+          "purity": 0.5,
+          "counts": {
+            "conflict": 5,
+            "full": 6,
+            "partial": 1
+          }
+        },
+        {
+          "key": "driving_safety",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "food_interaction",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "overdose",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "mechanism_of_action",
+          "n": 10,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 10
+          }
+        },
+        {
+          "key": "missed_dose",
+          "n": 10,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 10
+          }
+        },
+        {
+          "key": "patient_counseling",
+          "n": 10,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 10
+          }
+        },
+        {
+          "key": "treatment_duration",
+          "n": 10,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 10
+          }
+        },
+        {
+          "key": "alcohol_interaction",
+          "n": 9,
+          "majority_action": "conflict",
+          "purity": 1.0,
+          "counts": {
+            "conflict": 9
+          }
+        },
+        {
+          "key": "adverse_reaction_frequency",
+          "n": 8,
+          "majority_action": "partial",
+          "purity": 0.875,
+          "counts": {
+            "partial": 7,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "monitoring",
+          "n": 8,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 8
+          }
+        },
+        {
+          "key": "dosage_adjustment",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 6
+          }
+        },
+        {
+          "key": "overdose_management",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 6
+          }
+        },
+        {
+          "key": "special_population",
+          "n": 6,
+          "majority_action": "partial",
+          "purity": 0.8333333333333334,
+          "counts": {
+            "partial": 5,
+            "full": 1
+          }
+        },
+        {
+          "key": "drug_efficacy",
+          "n": 4,
+          "majority_action": "partial",
+          "purity": 0.75,
+          "counts": {
+            "partial": 3,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "abuse_potential",
+          "n": 3,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 3
+          }
+        },
+        {
+          "key": "lactation",
+          "n": 3,
+          "majority_action": "partial",
+          "purity": 0.6666666666666666,
+          "counts": {
+            "partial": 2,
+            "full": 1
+          }
+        }
+      ],
+      "source_type_x_action": [
+        {
+          "key": "openfda",
+          "n": 209,
+          "majority_action": "full",
+          "purity": 0.6220095693779905,
+          "counts": {
+            "partial": 68,
+            "full": 130,
+            "conflict": 11
+          }
+        },
+        {
+          "key": "fda_faers",
+          "n": 41,
+          "majority_action": "full",
+          "purity": 0.8292682926829268,
+          "counts": {
+            "full": 34,
+            "partial": 7
+          }
+        },
+        {
+          "key": "pubmed_literature",
+          "n": 38,
+          "majority_action": "partial",
+          "purity": 0.9210526315789473,
+          "counts": {
+            "partial": 35,
+            "full": 3
+          }
+        },
+        {
+          "key": "pubmedqa",
+          "n": 31,
+          "majority_action": "full",
+          "purity": 0.6451612903225806,
+          "counts": {
+            "full": 20,
+            "conflict": 9,
+            "partial": 2
+          }
+        }
+      ],
+      "root_claim_type_x_action": [
+        {
+          "key": "adverse_reaction",
+          "n": 32,
+          "majority_action": "full",
+          "purity": 0.84375,
+          "counts": {
+            "full": 27,
+            "partial": 5
+          }
+        },
+        {
+          "key": "indication",
+          "n": 31,
+          "majority_action": "full",
+          "purity": 0.6451612903225806,
+          "counts": {
+            "full": 20,
+            "conflict": 9,
+            "partial": 2
+          }
+        },
+        {
+          "key": "interaction",
+          "n": 17,
+          "majority_action": "full",
+          "purity": 0.5294117647058824,
+          "counts": {
+            "full": 9,
+            "partial": 7,
+            "conflict": 1
+          }
+        },
+        {
+          "key": "contraindication",
+          "n": 15,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 15
+          }
+        },
+        {
+          "key": "pregnancy",
+          "n": 14,
+          "majority_action": "partial",
+          "purity": 0.5714285714285714,
+          "counts": {
+            "conflict": 1,
+            "partial": 8,
+            "full": 5
+          }
+        },
+        {
+          "key": "storage",
+          "n": 13,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 13
+          }
+        },
+        {
+          "key": "administration",
+          "n": 12,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 12
+          }
+        },
+        {
+          "key": "dosage",
+          "n": 12,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 12
+          }
+        },
+        {
+          "key": "adverse_reaction_specific",
+          "n": 11,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 11
+          }
+        },
+        {
+          "key": "dosage_adjustment",
+          "n": 11,
+          "majority_action": "full",
+          "purity": 0.5454545454545454,
+          "counts": {
+            "full": 6,
+            "partial": 5
+          }
+        },
+        {
+          "key": "driving_safety",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "food_interaction",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "overdose",
+          "n": 11,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 11
+          }
+        },
+        {
+          "key": "mechanism_of_action",
+          "n": 10,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 10
+          }
+        },
+        {
+          "key": "missed_dose",
+          "n": 10,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 10
+          }
+        },
+        {
+          "key": "patient_counseling",
+          "n": 10,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 10
+          }
+        },
+        {
+          "key": "pharmacokinetics",
+          "n": 10,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 10
+          }
+        },
+        {
+          "key": "treatment_duration",
+          "n": 10,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 10
+          }
+        },
+        {
+          "key": "alcohol_interaction",
+          "n": 9,
+          "majority_action": "conflict",
+          "purity": 1.0,
+          "counts": {
+            "conflict": 9
+          }
+        },
+        {
+          "key": "special_population",
+          "n": 9,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 9
+          }
+        },
+        {
+          "key": "monitoring",
+          "n": 8,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 8
+          }
+        },
+        {
+          "key": "serious_adverse_reaction",
+          "n": 8,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 8
+          }
+        },
+        {
+          "key": "adverse_reaction_frequency",
+          "n": 7,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 7
+          }
+        },
+        {
+          "key": "lactation",
+          "n": 7,
+          "majority_action": "partial",
+          "purity": 0.5714285714285714,
+          "counts": {
+            "full": 3,
+            "partial": 4
+          }
+        },
+        {
+          "key": "special_populations",
+          "n": 7,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 7
+          }
+        },
+        {
+          "key": "overdose_management",
+          "n": 6,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 6
+          }
+        },
+        {
+          "key": "drug_efficacy",
+          "n": 4,
+          "majority_action": "partial",
+          "purity": 1.0,
+          "counts": {
+            "partial": 4
+          }
+        },
+        {
+          "key": "abuse_potential",
+          "n": 3,
+          "majority_action": "full",
+          "purity": 1.0,
+          "counts": {
+            "full": 3
+          }
+        }
+      ],
+      "source_type_x_weak_label": {
+        "openfda": {
+          "conditional_support": 68,
+          "full_support": 130,
+          "conflict": 11
+        },
+        "pubmedqa": {
+          "full_support": 20,
+          "conflict": 9,
+          "conditional_support": 2
+        },
+        "fda_faers": {
+          "full_support": 34,
+          "conditional_support": 7
+        },
+        "pubmed_literature": {
+          "conditional_support": 35,
+          "full_support": 3
+        }
+      },
+      "intent_majority_from_train_accuracy": 0.8934169278996865,
+      "intent_coverage_in_train": 1.0
+    }
+  },
+  "cross_split_overlap": {
+    "normalized_question_plus_question_en": {
+      "train__vs__dev": {
+        "shared_count": 0,
+        "examples": []
+      },
+      "train__vs__test": {
+        "shared_count": 0,
+        "examples": []
+      },
+      "dev__vs__test": {
+        "shared_count": 0,
+        "examples": []
+      }
+    },
+    "evidence_text_hash": {
+      "train__vs__dev": {
+        "shared_count": 144,
+        "examples": [
+          {
+            "sig": "02217db8f590a51996ea5dc53dce1f1a0232a747a638cd675eb98930ebc02d73",
+            "train": {
+              "idx": 394,
+              "question": "fluconazole最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluconazole\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 21,
+              "question": "使用fluconazole可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluconazole\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "02782418865cca7f4c3cfae3252d846dcccb5af983e4cb3555ea7c854fc832a0",
+            "train": {
+              "idx": 258,
+              "question": "levothyroxine漏服一次怎么办？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"levothyroxine\"&limit=1"
+            },
+            "dev": {
+              "idx": 188,
+              "question": "levothyroxine应该如何服用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"levothyroxine\"&limit=1"
+            }
+          },
+          {
+            "sig": "03db30675756d0f4e49eb6663bd57484a56e70428eb1b1d1d0e0155783219474",
+            "train": {
+              "idx": 867,
+              "question": "simvastatin有哪些使用禁忌？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"simvastatin\"&limit=1"
+            },
+            "dev": {
+              "idx": 177,
+              "question": "什么情况下不能使用simvastatin？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"simvastatin\"&limit=1"
+            }
+          },
+          {
+            "sig": "04533e37730114b35e2d64b49280c731c26bb713dee260621010effee0211d95",
+            "train": {
+              "idx": 78,
+              "question": "azithromycin和抗凝药能一起用吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"azithromycin\"&limit=1"
+            },
+            "dev": {
+              "idx": 7,
+              "question": "azithromycin有哪些药物相互作用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"azithromycin\"&limit=1"
+            }
+          },
+          {
+            "sig": "0924bb11d1b95ce4ea92a09ab3f7375da6f8c438f99466997b65ba48f86447b4",
+            "train": {
+              "idx": 243,
+              "question": "pioglitazone需要用多久？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"pioglitazone\"&limit=1"
+            },
+            "dev": {
+              "idx": 283,
+              "question": "pioglitazone应该如何服用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"pioglitazone\"&limit=1"
+            }
+          },
+          {
+            "sig": "095db6a82773393d2f1dc59a1ff6aac9f2d9c72a9cc61703c0be0f78170bd242",
+            "train": {
+              "idx": 606,
+              "question": "使用gabapentin可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"gabapentin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 123,
+              "question": "gabapentin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"gabapentin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "0e4bf4c73d94afde374d407c78dbcaca1cf7cebd0285f7d97062d668bf79afa5",
+            "train": {
+              "idx": 530,
+              "question": "ondansetron过量使用会怎样？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            },
+            "dev": {
+              "idx": 83,
+              "question": "使用ondansetron需要监测哪些指标？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            }
+          },
+          {
+            "sig": "0e53e1d43f643f3f892667f12b8d7a0203361c84b2860120711e62b9868f5380",
+            "train": {
+              "idx": 827,
+              "question": "ondansetron有哪些药物相互作用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            },
+            "dev": {
+              "idx": 302,
+              "question": "服用ondansetron期间能喝酒吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            }
+          },
+          {
+            "sig": "0e6896df6e82ca081cb42bc349ffb96680a52e6d5dfc69e985e678e3de506cc1",
+            "train": {
+              "idx": 446,
+              "question": "使用amiodarone需要监测哪些指标？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            },
+            "dev": {
+              "idx": 277,
+              "question": "amiodarone过量使用会怎样？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            }
+          },
+          {
+            "sig": "0f29b535fa50076988dcf9237c40982ae46758bb7269ac92a9211affc25f8d4b",
+            "train": {
+              "idx": 376,
+              "question": "ciprofloxacin应该如何服用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ciprofloxacin\"&limit=1"
+            },
+            "dev": {
+              "idx": 98,
+              "question": "ciprofloxacin需要用多久？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ciprofloxacin\"&limit=1"
+            }
+          }
+        ]
+      },
+      "train__vs__test": {
+        "shared_count": 133,
+        "examples": [
+          {
+            "sig": "010a5af20b49d1219059c9643d6a41a85104d65084317187dd141a52f28f10d3",
+            "train": {
+              "idx": 811,
+              "question": "lamotrigine的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"lamotrigine\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 166,
+              "question": "lamotrigine最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"lamotrigine\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "02449196efde29bd53447dc08950fa41f678530cd87a555b9f7cf79acaf3d72e",
+            "train": {
+              "idx": 65,
+              "question": "levetiracetam的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"levetiracetam\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 112,
+              "question": "使用levetiracetam可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"levetiracetam\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "02a1bf9af8d5ba1e738ed5271876efad07f44ea006ae5a2bfc80b9b5856f940f",
+            "train": {
+              "idx": 628,
+              "question": "enoxaparin的推荐剂量是多少？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"enoxaparin\"&limit=1"
+            },
+            "test": {
+              "idx": 108,
+              "question": "enoxaparin应该如何服用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"enoxaparin\"&limit=1"
+            }
+          },
+          {
+            "sig": "03f524a172e3ecc85d8ff32f21ff84f1166dc16f84d9c4432418d89575970397",
+            "train": {
+              "idx": 104,
+              "question": "semaglutide过量使用会怎样？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"semaglutide\"&limit=1"
+            },
+            "test": {
+              "idx": 180,
+              "question": "服用semaglutide后能开车吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"semaglutide\"&limit=1"
+            }
+          },
+          {
+            "sig": "04533e37730114b35e2d64b49280c731c26bb713dee260621010effee0211d95",
+            "train": {
+              "idx": 78,
+              "question": "azithromycin和抗凝药能一起用吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"azithromycin\"&limit=1"
+            },
+            "test": {
+              "idx": 213,
+              "question": "服用azithromycin期间能喝酒吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"azithromycin\"&limit=1"
+            }
+          },
+          {
+            "sig": "0614f2597746b962d9920dfbf6d5c1784fc13c768f53e90ad7872c8e27958463",
+            "train": {
+              "idx": 37,
+              "question": "服用metoprolol后能开车吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"metoprolol\"&limit=1"
+            },
+            "test": {
+              "idx": 160,
+              "question": "使用metoprolol需要监测哪些指标？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"metoprolol\"&limit=1"
+            }
+          },
+          {
+            "sig": "0e4bf4c73d94afde374d407c78dbcaca1cf7cebd0285f7d97062d668bf79afa5",
+            "train": {
+              "idx": 530,
+              "question": "ondansetron过量使用会怎样？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            },
+            "test": {
+              "idx": 14,
+              "question": "ondansetron常见副作用有哪些？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            }
+          },
+          {
+            "sig": "0e6896df6e82ca081cb42bc349ffb96680a52e6d5dfc69e985e678e3de506cc1",
+            "train": {
+              "idx": 446,
+              "question": "使用amiodarone需要监测哪些指标？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            },
+            "test": {
+              "idx": 292,
+              "question": "amiodarone常见副作用有哪些？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            }
+          },
+          {
+            "sig": "100583b4bd0db7016940f09e03f5c7e1e3e5addc7b4f3edd6d0e771d09fd3b46",
+            "train": {
+              "idx": 6,
+              "question": "lamotrigine需要用多久？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"lamotrigine\"&limit=1"
+            },
+            "test": {
+              "idx": 57,
+              "question": "lamotrigine肾功能不全需要调整剂量吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"lamotrigine\"&limit=1"
+            }
+          },
+          {
+            "sig": "12378988ed7452cf8f805f58debd312b2e5502abfd6aa54176b382c1db83bcd0",
+            "train": {
+              "idx": 174,
+              "question": "metformin肾功能不全需要调整剂量吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"metformin\"&limit=1"
+            },
+            "test": {
+              "idx": 205,
+              "question": "sitagliptin的推荐剂量是多少？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"sitagliptin\"&limit=1"
+            }
+          }
+        ]
+      },
+      "dev__vs__test": {
+        "shared_count": 45,
+        "examples": [
+          {
+            "sig": "04533e37730114b35e2d64b49280c731c26bb713dee260621010effee0211d95",
+            "dev": {
+              "idx": 7,
+              "question": "azithromycin有哪些药物相互作用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"azithromycin\"&limit=1"
+            },
+            "test": {
+              "idx": 213,
+              "question": "服用azithromycin期间能喝酒吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"azithromycin\"&limit=1"
+            }
+          },
+          {
+            "sig": "0e4bf4c73d94afde374d407c78dbcaca1cf7cebd0285f7d97062d668bf79afa5",
+            "dev": {
+              "idx": 83,
+              "question": "使用ondansetron需要监测哪些指标？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            },
+            "test": {
+              "idx": 14,
+              "question": "ondansetron常见副作用有哪些？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"ondansetron\"&limit=1"
+            }
+          },
+          {
+            "sig": "0e6896df6e82ca081cb42bc349ffb96680a52e6d5dfc69e985e678e3de506cc1",
+            "dev": {
+              "idx": 277,
+              "question": "amiodarone过量使用会怎样？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            },
+            "test": {
+              "idx": 292,
+              "question": "amiodarone常见副作用有哪些？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            }
+          },
+          {
+            "sig": "12378988ed7452cf8f805f58debd312b2e5502abfd6aa54176b382c1db83bcd0",
+            "dev": {
+              "idx": 151,
+              "question": "sitagliptin应该如何服用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"sitagliptin\"&limit=1"
+            },
+            "test": {
+              "idx": 205,
+              "question": "sitagliptin的推荐剂量是多少？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"sitagliptin\"&limit=1"
+            }
+          },
+          {
+            "sig": "1bf28a0ccf205b7e02e4302f929b5801db122fa697cfedaaa068013b2a2061a2",
+            "dev": {
+              "idx": 126,
+              "question": "使用venlafaxine需要监测哪些指标？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"venlafaxine\"&limit=1"
+            },
+            "test": {
+              "idx": 113,
+              "question": "venlafaxine过量使用会怎样？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"venlafaxine\"&limit=1"
+            }
+          },
+          {
+            "sig": "2ee4b7a71d8b6e6116375b20b7441151c5f637c514c1b9e206e0c130b774509d",
+            "dev": {
+              "idx": 183,
+              "question": "venlafaxine的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"venlafaxine\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 52,
+              "question": "venlafaxine最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"venlafaxine\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "2f1d0b5b2261b9681ee95482175369b907fbc0f14cbfab820ca8261a23be57ee",
+            "dev": {
+              "idx": 84,
+              "question": "tramadol漏服一次怎么办？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"tramadol\"&limit=1"
+            },
+            "test": {
+              "idx": 260,
+              "question": "tramadol应该如何服用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"tramadol\"&limit=1"
+            }
+          },
+          {
+            "sig": "2f474a4d9ae1ccd4dc7b671fe72aa2a09fd80e429b079c6a0449a83509068930",
+            "dev": {
+              "idx": 65,
+              "question": "metoclopramide漏服一次怎么办？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"metoclopramide\"&limit=1"
+            },
+            "test": {
+              "idx": 301,
+              "question": "metoclopramide的推荐剂量是多少？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"metoclopramide\"&limit=1"
+            }
+          },
+          {
+            "sig": "3be24b5a73fd38b0be1cf93da38a4b53a55661773d78e21a4b60e908cbbb09cc",
+            "dev": {
+              "idx": 78,
+              "question": "服用apixaban期间能喝酒吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"apixaban\"&limit=1"
+            },
+            "test": {
+              "idx": 203,
+              "question": "apixaban有哪些药物相互作用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"apixaban\"&limit=1"
+            }
+          },
+          {
+            "sig": "4596c05cd60a768660b3e462a9bdbd77ee656770374d597401c59cce1ed2f6e8",
+            "dev": {
+              "idx": 91,
+              "question": "服用clozapine期间能喝酒吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"clozapine\"&limit=1"
+            },
+            "test": {
+              "idx": 131,
+              "question": "clozapine有饮食禁忌吗？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"clozapine\"&limit=1"
+            }
+          }
+        ]
+      }
+    },
+    "pmid_qid_url_key": {
+      "train__vs__dev": {
+        "shared_count": 88,
+        "examples": [
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"allopurinol\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 392,
+              "question": "allopurinol的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"allopurinol\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 68,
+              "question": "使用allopurinol可能出现DIARRHOEA吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"allopurinol\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"amoxicillin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 290,
+              "question": "amoxicillin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"amoxicillin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 297,
+              "question": "amoxicillin最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"amoxicillin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"atorvastatin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 863,
+              "question": "atorvastatin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"atorvastatin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 93,
+              "question": "使用atorvastatin可能出现FATIGUE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"atorvastatin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 423,
+              "question": "azithromycin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 291,
+              "question": "使用azithromycin可能出现OFF LABEL USE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"ciprofloxacin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 83,
+              "question": "ciprofloxacin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"ciprofloxacin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 246,
+              "question": "使用ciprofloxacin可能出现FATIGUE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"ciprofloxacin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"digoxin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 1221,
+              "question": "digoxin最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"digoxin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 137,
+              "question": "使用digoxin可能出现DYSPNOEA吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"digoxin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluconazole\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 394,
+              "question": "fluconazole最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluconazole\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 21,
+              "question": "使用fluconazole可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluconazole\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"gabapentin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 606,
+              "question": "使用gabapentin可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"gabapentin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 123,
+              "question": "gabapentin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"gabapentin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"glipizide\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 996,
+              "question": "glipizide的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"glipizide\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 146,
+              "question": "glipizide最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"glipizide\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"lisinopril\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 1036,
+              "question": "lisinopril最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"lisinopril\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "dev": {
+              "idx": 105,
+              "question": "lisinopril的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"lisinopril\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          }
+        ]
+      },
+      "train__vs__test": {
+        "shared_count": 97,
+        "examples": [
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"amlodipine\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 125,
+              "question": "amlodipine最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"amlodipine\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 174,
+              "question": "amlodipine的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"amlodipine\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"aspirin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 324,
+              "question": "使用aspirin可能出现FATIGUE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"aspirin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 111,
+              "question": "aspirin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"aspirin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"atenolol\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 391,
+              "question": "atenolol的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"atenolol\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 79,
+              "question": "atenolol最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"atenolol\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azathioprine\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 425,
+              "question": "azathioprine的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azathioprine\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 33,
+              "question": "azathioprine最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azathioprine\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 423,
+              "question": "azithromycin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 8,
+              "question": "azithromycin最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"carvedilol\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 269,
+              "question": "使用carvedilol可能出现FATIGUE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"carvedilol\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 82,
+              "question": "carvedilol最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"carvedilol\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"dabigatran\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 68,
+              "question": "使用dabigatran可能出现DRUG INTERACTION吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"dabigatran\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 191,
+              "question": "dabigatran最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"dabigatran\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"enoxaparin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 456,
+              "question": "使用enoxaparin可能出现OFF LABEL USE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"enoxaparin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 96,
+              "question": "enoxaparin的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"enoxaparin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"escitalopram\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 91,
+              "question": "escitalopram的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"escitalopram\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 286,
+              "question": "使用escitalopram可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"escitalopram\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluoxetine\"&count=patient.reaction.reactionmeddrapt.exact",
+            "train": {
+              "idx": 120,
+              "question": "fluoxetine的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluoxetine\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 88,
+              "question": "使用fluoxetine可能出现DRUG INEFFECTIVE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"fluoxetine\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          }
+        ]
+      },
+      "dev__vs__test": {
+        "shared_count": 68,
+        "examples": [
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact",
+            "dev": {
+              "idx": 291,
+              "question": "使用azithromycin可能出现OFF LABEL USE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 8,
+              "question": "azithromycin最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"azithromycin\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"methotrexate\"&count=patient.reaction.reactionmeddrapt.exact",
+            "dev": {
+              "idx": 71,
+              "question": "methotrexate最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"methotrexate\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 163,
+              "question": "methotrexate的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"methotrexate\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"metoclopramide\"&count=patient.reaction.reactionmeddrapt.exact",
+            "dev": {
+              "idx": 306,
+              "question": "使用metoclopramide可能出现TARDIVE DYSKINESIA吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"metoclopramide\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 175,
+              "question": "metoclopramide最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"metoclopramide\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"metoprolol\"&count=patient.reaction.reactionmeddrapt.exact",
+            "dev": {
+              "idx": 237,
+              "question": "metoprolol最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"metoprolol\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 173,
+              "question": "使用metoprolol可能出现FATIGUE吗？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"metoprolol\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"venlafaxine\"&count=patient.reaction.reactionmeddrapt.exact",
+            "dev": {
+              "idx": 183,
+              "question": "venlafaxine的不良反应发生率如何？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"venlafaxine\"&count=patient.reaction.reactionmeddrapt.exact"
+            },
+            "test": {
+              "idx": 52,
+              "question": "venlafaxine最常见的不良反应是什么？",
+              "pmid_key": "https://api.fda.gov/drug/event.json?search=patient.drug.medicinalproduct:\"venlafaxine\"&count=patient.reaction.reactionmeddrapt.exact"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"albuterol\"&limit=1",
+            "dev": {
+              "idx": 46,
+              "question": "albuterol常见副作用有哪些？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"albuterol\"&limit=1"
+            },
+            "test": {
+              "idx": 31,
+              "question": "albuterol漏服一次怎么办？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"albuterol\"&limit=1"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"allopurinol\"&limit=1",
+            "dev": {
+              "idx": 162,
+              "question": "allopurinol过量怎么办？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"allopurinol\"&limit=1"
+            },
+            "test": {
+              "idx": 9,
+              "question": "allopurinol有哪些药物相互作用？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"allopurinol\"&limit=1"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1",
+            "dev": {
+              "idx": 87,
+              "question": "使用amiodarone患者需要了解什么？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            },
+            "test": {
+              "idx": 61,
+              "question": "amiodarone有哪些使用禁忌？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amiodarone\"&limit=1"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amlodipine\"&limit=1",
+            "dev": {
+              "idx": 116,
+              "question": "amlodipine常见副作用有哪些？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amlodipine\"&limit=1"
+            },
+            "test": {
+              "idx": 24,
+              "question": "amlodipine漏服一次怎么办？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amlodipine\"&limit=1"
+            }
+          },
+          {
+            "sig": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amoxicillin\"&limit=1",
+            "dev": {
+              "idx": 13,
+              "question": "使用amoxicillin患者需要了解什么？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amoxicillin\"&limit=1"
+            },
+            "test": {
+              "idx": 39,
+              "question": "amoxicillin的推荐剂量是多少？",
+              "pmid_key": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"amoxicillin\"&limit=1"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

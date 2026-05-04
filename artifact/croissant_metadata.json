@@ -1,0 +1,392 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "https://schema.org/",
+    "conformsTo": "dct:conformsTo",
+    "citeAs": "cr:citeAs",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "jsonPath": "cr:jsonPath",
+    "recordSet": "cr:recordSet",
+    "source": "cr:source"
+  },
+  "@type": "Dataset",
+  "name": "Anonymous Claim-Selective Certification Evaluation Artifact",
+  "alternateName": "Claim-selective certification weak-label evaluation splits",
+  "description": "An anonymized supplemental metadata record for the claim-selective certification evaluation artifact. The package contains a primary real-source-only split, a derived source/evidence-novel boundary slice, counterfactual abstain stress slices, synthetic stress slices, code, diagnostics, and reproduction commands used to evaluate the paper's claims.",
+  "version": "submission-anonymous-2026-05-04",
+  "dateModified": "2026-05-04",
+  "inLanguage": [
+    "en",
+    "zh"
+  ],
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "license": "Source-specific terms apply; see artifact/data_manifest.md and the paper appendix for openFDA, DailyMed/NLM, PubMed/NLM, PubMedQA, and model-license notes.",
+  "isAccessibleForFree": true,
+  "keywords": [
+    "retrieval-augmented generation",
+    "medical question answering",
+    "claim-selective certification",
+    "claim-level evaluation",
+    "weak labels",
+    "risk calibration",
+    "NeurIPS E&D artifact"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "Anonymous Authors"
+  },
+  "citation": "Anonymous submission, 2026. Claim-Selective Certification for High-Risk Medical Retrieval-Augmented Generation.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "primary_train_jsonl",
+      "name": "primary_real_source_train",
+      "description": "Training split for the primary real-source-only protocol.",
+      "contentUrl": "data/splits/primary_real_source/train.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "2229050 B",
+      "sha256": "313FE843BF154B74C027C05B3D979C50157A41B494C54E1B6F96A65B681EB847"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "primary_dev_eval_jsonl",
+      "name": "primary_real_source_dev_eval",
+      "description": "Development evaluation split for tuning-facing checks and reported dev metrics.",
+      "contentUrl": "data/splits/primary_real_source/dev_eval.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "1004907 B",
+      "sha256": "B1E8CB27318DED9AED250713C7CD8D386A75ACFD5E768D859148958863A4CE3D"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "primary_test_eval_jsonl",
+      "name": "primary_real_source_test_eval",
+      "description": "Held-out regression-checked evaluation split for reported test metrics.",
+      "contentUrl": "data/splits/primary_real_source/test_eval.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "1035871 B",
+      "sha256": "597A74287C580CB332DD2AC189504FBA9B6B7522C276E88BA140724E7B788D64"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic_unique_stress_jsonl",
+      "name": "synthetic_pharma_unique_stress",
+      "description": "Unique synthetic stress slice kept outside the primary result table.",
+      "contentUrl": "data/stress_sets/synthetic_pharma_unique_stress.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "25709 B",
+      "sha256": "A92BFE1E9325721DCC4B68DA7BC3FDF8A717849B5A7D903FF239144322DBB234"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic_eval_stress_jsonl",
+      "name": "synthetic_pharma_eval_stress",
+      "description": "Synthetic stress evaluation file kept outside the primary result table.",
+      "contentUrl": "data/stress_sets/synthetic_pharma_eval_stress.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "32968 B",
+      "sha256": "351BFBA4319E5CC73F54C1A2A73D5EC18865FD021BE7583836C4B71727ADBB40"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "abstain_source_missing_dev_jsonl",
+      "name": "abstain_source_missing_dev_eval",
+      "description": "Counterfactual source-missing dev stress split used as an interface-completeness check. Questions and claim skeletons are preserved from the primary dev split, evidence is removed, and gold actions are set to abstain; this is not a natural abstention benchmark.",
+      "contentUrl": "data/stress_sets/abstain_source_missing/dev_eval.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "541619 B",
+      "sha256": "91FB690EBCFA46FCBBFC36EE77113A40A7A41504A0519ED78EAD73ACD943F352"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "abstain_source_missing_test_jsonl",
+      "name": "abstain_source_missing_test_eval",
+      "description": "Counterfactual source-missing test-regression stress split used as an interface-completeness check. Questions and claim skeletons are preserved from the primary test split, evidence is removed, and gold actions are set to abstain; this is not a natural abstention benchmark.",
+      "contentUrl": "data/stress_sets/abstain_source_missing/test_eval.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "551012 B",
+      "sha256": "990C6D958B144AF561F80E2DB1EE69789CF9D1BA922FB1704D678516FDD0804F"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "source_novel_dev_jsonl",
+      "name": "source_url_and_evidence_text_novel_dev_eval",
+      "description": "Derived source/evidence-novel dev boundary slice. Rows come from the primary dev split and require both source_url and evidence_text to be absent from train; this is not a full source-disjoint benchmark.",
+      "contentUrl": "data/eval_slices/source_url_and_evidence_text_novel/dev_eval.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "293658 B",
+      "sha256": "02E6EB16D8EA08AEF6F63F58A7BE18CE5D367EFDF1E623D74CDD01F8248E39CF"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "source_novel_test_jsonl",
+      "name": "source_url_and_evidence_text_novel_test_eval",
+      "description": "Derived source/evidence-novel test boundary slice. Rows come from the primary test split and require both source_url and evidence_text to be absent from train; this is not a full source-disjoint benchmark.",
+      "contentUrl": "data/eval_slices/source_url_and_evidence_text_novel/test_eval.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "contentSize": "300651 B",
+      "sha256": "6C3D1E3C0075792DCE055A210064C6B018603B5BB538423B4B0D8C08DB0E5FC2"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "name": "primary_real_source_train",
+      "description": "Rows from public-source medical QA examples used for the primary split training side.",
+      "fileSet": {
+        "@id": "primary_train_jsonl"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "question",
+          "description": "User-facing question, often Chinese.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_train_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "question_en",
+          "description": "English question when available.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_train_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.question_en"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "evidence_text",
+          "description": "Retrieved or source evidence text used for weak-label and selector evaluation.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_train_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.evidence_text"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "weak_label",
+          "description": "Construction-derived weak supervision label.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_train_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.weak_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "claim_type",
+          "description": "Source-level claim category used by diagnostics and weak-label construction.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_train_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.claim_type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_type",
+          "description": "Public source family, such as openFDA, FDA FAERS, PubMed literature, or PubMedQA.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_train_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.source_type"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "name": "primary_real_source_eval",
+      "description": "Development and test evaluation records with weak-label gold actions, claim certificates, and evidence pools.",
+      "fileSet": [
+        {
+          "@id": "primary_dev_eval_jsonl"
+        },
+        {
+          "@id": "primary_test_eval_jsonl"
+        }
+      ],
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "question",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "gold_action",
+          "description": "Weak-label-derived action in the full/partial/conflict/abstain space.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.gold_action"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "gold_claims",
+          "description": "Weak-label claim records used to compute certificate metrics.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.gold_claims"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "evidence_pool",
+          "description": "Evidence candidates available to the selector.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.evidence_pool"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "trust_certificate",
+          "description": "Certificate record for weak-label evaluation.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.trust_certificate"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "name": "source_evidence_novel_eval",
+      "description": "Derived boundary evaluation records selected from primary dev/test rows whose source URL and evidence text are both absent from training.",
+      "fileSet": [
+        {
+          "@id": "source_novel_dev_jsonl"
+        },
+        {
+          "@id": "source_novel_test_jsonl"
+        }
+      ],
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "question",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "gold_action",
+          "description": "Weak-label-derived action in the full/partial/conflict/abstain space.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.gold_action"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_url",
+          "description": "Source URL used to define source novelty against the training split.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.source_url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "evidence_text",
+          "description": "Evidence text used to define evidence novelty against the training split.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.evidence_text"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_type",
+          "description": "Public source family for slice diagnostics.",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "jsonPath": "$.source_type"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "rai:dataCollection": "The primary real-source-only split is assembled from public medical QA and regulatory/literature sources, with synthetic examples removed from train/dev/test and retained only as separate stress slices.",
+  "rai:dataCollectionType": "Public-source reuse and weak-label construction; no new human-subject collection.",
+  "rai:dataCollectionTimeFrame": "Primary source extraction and packaging were performed in April 2026.",
+  "rai:dataPreprocessingProtocol": "Records were normalized into JSONL, deduplicated by sample signature, split into primary real-source-only train/dev/test files, and evaluated under a shared weak-label certificate protocol.",
+  "rai:dataAnnotationProtocol": "Labels are construction-derived weak labels from source metadata, evidence text, claim skeletons, and deterministic mapping rules. They are not expert clinical annotations.",
+  "rai:dataAnnotationAnalysis": "The paper reports shortcut controls, source-overlap audits, a derived source/evidence-novel boundary holdout, bootstrap intervals, and duplicate checks to characterize label-policy coupling and split reuse.",
+  "rai:machineAnnotationTools": "Template-based claim decomposition, cue-based relation scoring, optional learned/NLI relation baselines, and deterministic selector policies.",
+  "rai:personalSensitiveInformation": "The package is based on public drug-label, pharmacovigilance aggregate, literature/abstract, benchmark, and synthetic examples; it is not designed to contain personally identifying patient records.",
+  "rai:dataBiases": "Action labels carry source- and intent-conditioned priors; metadata-only shortcut controls can recover much of the weak-label action space. Source URLs and evidence texts recur across splits.",
+  "rai:dataLimitations": "Weak labels are not clinical ground truth; the primary split is a same-source-family protocol evaluation, not a source-disjoint benchmark; the source/evidence-novel holdout is derived from primary evaluation rows rather than independently resampled; dev/test contain no gold abstain cases, so abstention is tested only through counterfactual source-missing interface-completeness stress under complete evidence removal; PubMedQA-style abstract judgments remain difficult.",
+  "rai:dataUseCases": "Research on claim-selective RAG evaluation, certificate metrics, action calibration, and diagnostic baselines. Not intended for clinical decision support or deployment.",
+  "rai:dataSocialImpact": "The artifact supports transparency for high-stakes QA evaluation by exposing unsupported-claim risk, retained utility, action behavior, source overlap, and shortcut diagnostics.",
+  "rai:dataReleaseMaintenance": "Anonymous submission package with a curated reviewer-facing whitelist; final public hosting URL, license aggregation, and any platform-generated Croissant metadata should be reconciled before camera-ready release."
+}

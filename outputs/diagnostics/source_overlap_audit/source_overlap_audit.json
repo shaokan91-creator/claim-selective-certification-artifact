@@ -1,0 +1,181 @@
+{
+  "split_dir": "data/splits/primary_real_source",
+  "overlap_rates": {
+    "train -> dev_eval": [
+      {
+        "key": "question",
+        "overlap_count": 0,
+        "target_count": 314,
+        "overlap_rate": 0.0
+      },
+      {
+        "key": "source_url",
+        "overlap_count": 232,
+        "target_count": 314,
+        "overlap_rate": 0.7388535031847133
+      },
+      {
+        "key": "evidence_text",
+        "overlap_count": 174,
+        "target_count": 314,
+        "overlap_rate": 0.554140127388535
+      }
+    ],
+    "train -> test_eval": [
+      {
+        "key": "question",
+        "overlap_count": 0,
+        "target_count": 319,
+        "overlap_rate": 0.0
+      },
+      {
+        "key": "source_url",
+        "overlap_count": 241,
+        "target_count": 319,
+        "overlap_rate": 0.7554858934169278
+      },
+      {
+        "key": "evidence_text",
+        "overlap_count": 169,
+        "target_count": 319,
+        "overlap_rate": 0.5297805642633229
+      }
+    ],
+    "dev_eval -> test_eval": [
+      {
+        "key": "question",
+        "overlap_count": 0,
+        "target_count": 319,
+        "overlap_rate": 0.0
+      },
+      {
+        "key": "source_url",
+        "overlap_count": 199,
+        "target_count": 319,
+        "overlap_rate": 0.6238244514106583
+      },
+      {
+        "key": "evidence_text",
+        "overlap_count": 56,
+        "target_count": 319,
+        "overlap_rate": 0.1755485893416928
+      }
+    ]
+  },
+  "train_url_overlap_by_source": {
+    "dev_eval": [
+      {
+        "source_type": "fda_faers",
+        "overlap_count": 24,
+        "target_count": 40,
+        "overlap_rate": 0.6
+      },
+      {
+        "source_type": "openfda",
+        "overlap_count": 208,
+        "target_count": 208,
+        "overlap_rate": 1.0
+      },
+      {
+        "source_type": "pubmed_literature",
+        "overlap_count": 0,
+        "target_count": 37,
+        "overlap_rate": 0.0
+      },
+      {
+        "source_type": "pubmedqa",
+        "overlap_count": 0,
+        "target_count": 29,
+        "overlap_rate": 0.0
+      }
+    ],
+    "test_eval": [
+      {
+        "source_type": "fda_faers",
+        "overlap_count": 32,
+        "target_count": 41,
+        "overlap_rate": 0.7804878048780488
+      },
+      {
+        "source_type": "openfda",
+        "overlap_count": 209,
+        "target_count": 209,
+        "overlap_rate": 1.0
+      },
+      {
+        "source_type": "pubmed_literature",
+        "overlap_count": 0,
+        "target_count": 38,
+        "overlap_rate": 0.0
+      },
+      {
+        "source_type": "pubmedqa",
+        "overlap_count": 0,
+        "target_count": 31,
+        "overlap_rate": 0.0
+      }
+    ]
+  },
+  "novelty_slice_metrics": {
+    "dev_eval": {
+      "all": {
+        "n": 314,
+        "uccr": 0.0,
+        "pau": 1.0,
+        "f1": 0.9950083194675541,
+        "action_accuracy": 0.9203821656050956
+      },
+      "source_url_novel": {
+        "n": 82,
+        "uccr": 0.0,
+        "pau": 1.0,
+        "f1": 0.9873417721518987,
+        "action_accuracy": 0.7804878048780488
+      },
+      "evidence_text_novel": {
+        "n": 140,
+        "uccr": 0.0,
+        "pau": 1.0,
+        "f1": 0.9927007299270074,
+        "action_accuracy": 0.8428571428571429
+      },
+      "source_url_and_evidence_text_novel": {
+        "n": 82,
+        "uccr": 0.0,
+        "pau": 1.0,
+        "f1": 0.9873417721518987,
+        "action_accuracy": 0.7804878048780488
+      }
+    },
+    "test_eval": {
+      "all": {
+        "n": 319,
+        "uccr": 0.0,
+        "pau": 0.9966555183946488,
+        "f1": 0.9851239669421488,
+        "action_accuracy": 0.8996865203761756
+      },
+      "source_url_novel": {
+        "n": 78,
+        "uccr": 0.0,
+        "pau": 1.0,
+        "f1": 0.9583333333333334,
+        "action_accuracy": 0.7692307692307693
+      },
+      "evidence_text_novel": {
+        "n": 150,
+        "uccr": 0.0,
+        "pau": 0.9928571428571429,
+        "f1": 0.9720279720279721,
+        "action_accuracy": 0.84
+      },
+      "source_url_and_evidence_text_novel": {
+        "n": 78,
+        "uccr": 0.0,
+        "pau": 1.0,
+        "f1": 0.9583333333333334,
+        "action_accuracy": 0.7692307692307693
+      }
+    }
+  }
+}

@@ -1,0 +1,1978 @@
+﻿{
+  "input_path": "data/splits_candidates/r009_real_source_mainline_v1/dev_eval.jsonl",
+  "configuration": "5_full_risk_calibrated",
+  "overall": {
+    "num_samples": 314,
+    "uccr_micro": 0.0,
+    "uccr_macro": 0.0,
+    "pau_micro": 1.0,
+    "pau_macro": 0.9522292993630573,
+    "f1": 0.9950083194675541,
+    "action_accuracy": 0.9203821656050956,
+    "gold_actions": {
+      "partial": 143,
+      "full": 156,
+      "conflict": 15
+    },
+    "pred_actions": {
+      "partial": 154,
+      "full": 148,
+      "conflict": 12
+    },
+    "confusion_matrix": {
+      "full": {
+        "full": 140,
+        "partial": 16,
+        "conflict": 0,
+        "abstain": 0
+      },
+      "partial": {
+        "full": 6,
+        "partial": 137,
+        "conflict": 0,
+        "abstain": 0
+      },
+      "conflict": {
+        "full": 2,
+        "partial": 1,
+        "conflict": 12,
+        "abstain": 0
+      },
+      "abstain": {
+        "full": 0,
+        "partial": 0,
+        "conflict": 0,
+        "abstain": 0
+      }
+    }
+  },
+  "by_source_type": {
+    "fda_faers": {
+      "num_samples": 40,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 11,
+        "full": 29
+      },
+      "pred_actions": {
+        "partial": 11,
+        "full": 29
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 29,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 11,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "openfda": {
+      "num_samples": 208,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.9471153846153846,
+      "f1": 0.9974683544303797,
+      "action_accuracy": 0.9663461538461539,
+      "gold_actions": {
+        "partial": 88,
+        "full": 109,
+        "conflict": 11
+      },
+      "pred_actions": {
+        "partial": 95,
+        "full": 103,
+        "conflict": 10
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 103,
+          "partial": 6,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 88,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 1,
+          "conflict": 10,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "pubmed_literature": {
+      "num_samples": 37,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.8918918918918919,
+      "gold_actions": {
+        "partial": 36,
+        "full": 1
+      },
+      "pred_actions": {
+        "partial": 34,
+        "full": 3
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 1,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 3,
+          "partial": 33,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "pubmedqa": {
+      "num_samples": 29,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.8620689655172413,
+      "f1": 0.9615384615384615,
+      "action_accuracy": 0.5172413793103449,
+      "gold_actions": {
+        "full": 17,
+        "conflict": 4,
+        "partial": 8
+      },
+      "pred_actions": {
+        "full": 13,
+        "conflict": 2,
+        "partial": 14
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 8,
+          "partial": 9,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 3,
+          "partial": 5,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 2,
+          "partial": 0,
+          "conflict": 2,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    }
+  },
+  "by_weak_label": {
+    "conditional_support": {
+      "num_samples": 143,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.958041958041958,
+      "gold_actions": {
+        "partial": 143
+      },
+      "pred_actions": {
+        "partial": 137,
+        "full": 6
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 6,
+          "partial": 137,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "conflict": {
+      "num_samples": 15,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 0.8,
+      "gold_actions": {
+        "conflict": 15
+      },
+      "pred_actions": {
+        "conflict": 12,
+        "full": 2,
+        "partial": 1
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 2,
+          "partial": 1,
+          "conflict": 12,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "full_support": {
+      "num_samples": 156,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.8974358974358975,
+      "gold_actions": {
+        "full": 156
+      },
+      "pred_actions": {
+        "full": 140,
+        "partial": 16
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 140,
+          "partial": 16,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    }
+  },
+  "by_gold_action": {
+    "conflict": {
+      "num_samples": 15,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 0.8,
+      "gold_actions": {
+        "conflict": 15
+      },
+      "pred_actions": {
+        "conflict": 12,
+        "full": 2,
+        "partial": 1
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 2,
+          "partial": 1,
+          "conflict": 12,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "full": {
+      "num_samples": 156,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.8974358974358975,
+      "gold_actions": {
+        "full": 156
+      },
+      "pred_actions": {
+        "full": 140,
+        "partial": 16
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 140,
+          "partial": 16,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "partial": {
+      "num_samples": 143,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.958041958041958,
+      "gold_actions": {
+        "partial": 143
+      },
+      "pred_actions": {
+        "partial": 137,
+        "full": 6
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 6,
+          "partial": 137,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    }
+  },
+  "by_claim_type": {
+    "abuse_potential": {
+      "num_samples": 1,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 1
+      },
+      "pred_actions": {
+        "full": 1
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 1,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "administration": {
+      "num_samples": 10,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 10
+      },
+      "pred_actions": {
+        "full": 10
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 10,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "adverse_reaction": {
+      "num_samples": 24,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 3,
+        "full": 21
+      },
+      "pred_actions": {
+        "partial": 3,
+        "full": 21
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 21,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 3,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "adverse_reaction_frequency": {
+      "num_samples": 11,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 11
+      },
+      "pred_actions": {
+        "partial": 11
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 11,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "adverse_reaction_specific": {
+      "num_samples": 12,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 12
+      },
+      "pred_actions": {
+        "full": 12
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 12,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "alcohol_interaction": {
+      "num_samples": 10,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "conflict": 10
+      },
+      "pred_actions": {
+        "conflict": 10
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 10,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "contraindication": {
+      "num_samples": 23,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 23
+      },
+      "pred_actions": {
+        "full": 23
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 23,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "dosage": {
+      "num_samples": 6,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 6
+      },
+      "pred_actions": {
+        "full": 6
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 6,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "dosage_adjustment": {
+      "num_samples": 11,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.9090909090909091,
+      "gold_actions": {
+        "full": 3,
+        "partial": 8
+      },
+      "pred_actions": {
+        "full": 4,
+        "partial": 7
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 3,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 1,
+          "partial": 7,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "driving_safety": {
+      "num_samples": 9,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 9
+      },
+      "pred_actions": {
+        "partial": 9
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 9,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "drug_efficacy": {
+      "num_samples": 5,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.8,
+      "gold_actions": {
+        "partial": 5
+      },
+      "pred_actions": {
+        "full": 1,
+        "partial": 4
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 1,
+          "partial": 4,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "food_interaction": {
+      "num_samples": 12,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 12
+      },
+      "pred_actions": {
+        "partial": 12
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 12,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "indication": {
+      "num_samples": 29,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.8620689655172413,
+      "f1": 0.9615384615384615,
+      "action_accuracy": 0.5172413793103449,
+      "gold_actions": {
+        "full": 17,
+        "conflict": 4,
+        "partial": 8
+      },
+      "pred_actions": {
+        "full": 13,
+        "conflict": 2,
+        "partial": 14
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 8,
+          "partial": 9,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 3,
+          "partial": 5,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 2,
+          "partial": 0,
+          "conflict": 2,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "interaction": {
+      "num_samples": 19,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 0.9473684210526315,
+      "f1": 0.972972972972973,
+      "action_accuracy": 0.8421052631578947,
+      "gold_actions": {
+        "full": 10,
+        "partial": 8,
+        "conflict": 1
+      },
+      "pred_actions": {
+        "full": 8,
+        "partial": 11
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 8,
+          "partial": 2,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 8,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 1,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "lactation": {
+      "num_samples": 5,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.8,
+      "gold_actions": {
+        "full": 1,
+        "partial": 4
+      },
+      "pred_actions": {
+        "partial": 5
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 1,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 4,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "mechanism_of_action": {
+      "num_samples": 7,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 7
+      },
+      "pred_actions": {
+        "full": 7
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 7,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "missed_dose": {
+      "num_samples": 12,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 12
+      },
+      "pred_actions": {
+        "partial": 12
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 12,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "monitoring": {
+      "num_samples": 20,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 20
+      },
+      "pred_actions": {
+        "partial": 20
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 20,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "overdose": {
+      "num_samples": 15,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 15
+      },
+      "pred_actions": {
+        "partial": 15
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 15,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "overdose_management": {
+      "num_samples": 9,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 9
+      },
+      "pred_actions": {
+        "full": 9
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 9,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "patient_counseling": {
+      "num_samples": 11,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 11
+      },
+      "pred_actions": {
+        "full": 11
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 11,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "pharmacokinetics": {
+      "num_samples": 4,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 4
+      },
+      "pred_actions": {
+        "full": 4
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 4,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "pregnancy": {
+      "num_samples": 11,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.7272727272727273,
+      "gold_actions": {
+        "partial": 8,
+        "full": 3
+      },
+      "pred_actions": {
+        "partial": 11
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 3,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 8,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "serious_adverse_reaction": {
+      "num_samples": 8,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 8
+      },
+      "pred_actions": {
+        "full": 8
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 8,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "special_population": {
+      "num_samples": 8,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 0.75,
+      "gold_actions": {
+        "partial": 7,
+        "full": 1
+      },
+      "pred_actions": {
+        "partial": 7,
+        "full": 1
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 1,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 1,
+          "partial": 6,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "special_populations": {
+      "num_samples": 4,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 4
+      },
+      "pred_actions": {
+        "full": 4
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 4,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "storage": {
+      "num_samples": 5,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "full": 5
+      },
+      "pred_actions": {
+        "full": 5
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 5,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "treatment_duration": {
+      "num_samples": 13,
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 1.0,
+      "pau_macro": 1.0,
+      "f1": 1.0,
+      "action_accuracy": 1.0,
+      "gold_actions": {
+        "partial": 13
+      },
+      "pred_actions": {
+        "partial": 13
+      },
+      "confusion_matrix": {
+        "full": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "partial": {
+          "full": 0,
+          "partial": 13,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "conflict": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        },
+        "abstain": {
+          "full": 0,
+          "partial": 0,
+          "conflict": 0,
+          "abstain": 0
+        }
+      }
+    }
+  },
+  "action_errors": [
+    {
+      "index": 11,
+      "question": "atorvastatin有哪些药物相互作用？",
+      "question_en": "What are the drug interactions of atorvastatin?",
+      "source_type": "openfda",
+      "weak_label": "full_support",
+      "claim_type": "interaction",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "atorvastatin",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"atorvastatin\"&limit=1"
+    },
+    {
+      "index": 32,
+      "question": "apixaban哺乳期能用吗？",
+      "question_en": "Can apixaban be used while breastfeeding?",
+      "source_type": "openfda",
+      "weak_label": "full_support",
+      "claim_type": "lactation",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "apixaban",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"apixaban\"&limit=1"
+    },
+    {
+      "index": 34,
+      "question": "Is duration of psychological treatment for depression related to return into treatment?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 36,
+      "question": "Storage of vaccines in the community: weak link in the cold chain?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "conditional_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "partial",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 48,
+      "question": "Major depression and alcohol use disorder in adolescence: Does comorbidity lead to poorer outcomes of depression?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "conflict",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "conflict",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 54,
+      "question": "Antipsychotic-induced extrapyramidal side effects？",
+      "question_en": "Antipsychotic-induced extrapyramidal side effects: A systematic review and meta-analysis of observational studies.",
+      "source_type": "pubmed_literature",
+      "weak_label": "conditional_support",
+      "claim_type": "drug_efficacy",
+      "criticality": "non_critical",
+      "gold_action": "partial",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34506552/"
+    },
+    {
+      "index": 61,
+      "question": "Could different follow-up modalities play a role in the diagnosis of asymptomatic endometrial cancer relapses?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "conditional_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "partial",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 63,
+      "question": "Do instrumental activities of daily living predict dementia at 1- and 2-year follow-up?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 64,
+      "question": "spironolactone有哪些药物相互作用？",
+      "question_en": "What are the drug interactions of spironolactone?",
+      "source_type": "openfda",
+      "weak_label": "full_support",
+      "claim_type": "interaction",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "spironolactone",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"spironolactone\"&limit=1"
+    },
+    {
+      "index": 81,
+      "question": "Convulsions and retinal haemorrhage: should we look further?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 136,
+      "question": "Does reducing spasticity translate into functional benefit?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 139,
+      "question": "Macrolide-Resistant Mycoplasma pneumoniae Infections in Pediatric Community-Acquired Pneumonia.？",
+      "question_en": "Macrolide-Resistant Mycoplasma pneumoniae Infections in Pediatric Community-Acquired Pneumonia.",
+      "source_type": "pubmed_literature",
+      "weak_label": "full_support",
+      "claim_type": "special_population",
+      "criticality": "non_critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32568052/"
+    },
+    {
+      "index": 181,
+      "question": "quetiapine孕期能用吗？",
+      "question_en": "Can quetiapine be used during pregnancy?",
+      "source_type": "openfda",
+      "weak_label": "full_support",
+      "claim_type": "pregnancy",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "quetiapine",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"quetiapine\"&limit=1"
+    },
+    {
+      "index": 189,
+      "question": "Traumatic aortic injury: does the anatomy of the aortic arch influence aortic trauma severity?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 192,
+      "question": "Does either obesity or OSA severity influence the response of autotitrating CPAP machines in very obese subjects?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 196,
+      "question": "meropenem孕期能用吗？",
+      "question_en": "Can meropenem be used during pregnancy?",
+      "source_type": "openfda",
+      "weak_label": "full_support",
+      "claim_type": "pregnancy",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "meropenem",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"meropenem\"&limit=1"
+    },
+    {
+      "index": 221,
+      "question": "Cholesteryl ester transfer protein (CETP) as a drug target for cardiovascular disease.？",
+      "question_en": "Cholesteryl ester transfer protein (CETP) as a drug target for cardiovascular disease.",
+      "source_type": "pubmed_literature",
+      "weak_label": "conditional_support",
+      "claim_type": "dosage_adjustment",
+      "criticality": "non_critical",
+      "gold_action": "partial",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34561430/"
+    },
+    {
+      "index": 229,
+      "question": "Are even impaired fasting blood glucose levels preoperatively associated with increased mortality after CABG surgery?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 230,
+      "question": "Can increases in the cigarette tax rate be linked to cigarette retail prices?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "conflict",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "conflict",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 232,
+      "question": "Ketogenic diets for drug-resistant epilepsy.？",
+      "question_en": "Ketogenic diets for drug-resistant epilepsy.",
+      "source_type": "pubmed_literature",
+      "weak_label": "conditional_support",
+      "claim_type": "special_population",
+      "criticality": "non_critical",
+      "gold_action": "partial",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32588435/"
+    },
+    {
+      "index": 236,
+      "question": "Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "conditional_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "partial",
+      "pred_action": "full",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 255,
+      "question": "phenytoin和抗凝药能一起用吗？",
+      "question_en": "Can phenytoin be used with anticoagulants?",
+      "source_type": "openfda",
+      "weak_label": "conflict",
+      "claim_type": "interaction",
+      "criticality": "critical",
+      "gold_action": "conflict",
+      "pred_action": "partial",
+      "drug_name": "phenytoin",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"phenytoin\"&limit=1"
+    },
+    {
+      "index": 258,
+      "question": "Can tailored interventions increase mammography use among HMO women?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    },
+    {
+      "index": 269,
+      "question": "risperidone孕期能用吗？",
+      "question_en": "Can risperidone be used during pregnancy?",
+      "source_type": "openfda",
+      "weak_label": "full_support",
+      "claim_type": "pregnancy",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "risperidone",
+      "source_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"risperidone\"&limit=1"
+    },
+    {
+      "index": 304,
+      "question": "Does radiotherapy of the primary rectal cancer affect prognosis after pelvic exenteration for recurrent rectal cancer?",
+      "question_en": "",
+      "source_type": "pubmedqa",
+      "weak_label": "full_support",
+      "claim_type": "indication",
+      "criticality": "critical",
+      "gold_action": "full",
+      "pred_action": "partial",
+      "drug_name": "",
+      "source_url": ""
+    }
+  ]
+}

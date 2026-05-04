@@ -1,0 +1,212 @@
+{
+  "description": "Primary real-source-only split for paper-facing reproduction",
+  "candidate_dir": "data/splits/primary_real_source",
+  "synthetic_stress_path": "data/stress_sets/synthetic_pharma_unique_stress.jsonl",
+  "synthetic_eval_stress_path": "data/stress_sets/synthetic_pharma_eval_stress.jsonl",
+  "source_files": {
+    "train": "data/splits/train.jsonl",
+    "dev": "data/splits/dev.jsonl",
+    "dev_eval": "data/splits/dev_eval.jsonl",
+    "test": "data/splits/test.jsonl",
+    "test_eval": "data/splits/test_eval.jsonl"
+  },
+  "real_candidate_counts": {
+    "train": 1470,
+    "dev": 314,
+    "dev_eval": 314,
+    "test": 319,
+    "test_eval": 319
+  },
+  "original_counts": {
+    "train": 1554,
+    "dev": 332,
+    "dev_eval": 332,
+    "test": 337,
+    "test_eval": 337
+  },
+  "removed_synthetic_counts": {
+    "train": 84,
+    "dev": 18,
+    "dev_eval": 18,
+    "test": 18,
+    "test_eval": 18
+  },
+  "real_candidate_source_distribution": {
+    "train": {
+      "openfda": 970,
+      "fda_faers": 188,
+      "pubmedqa": 139,
+      "pubmed_literature": 173
+    },
+    "dev": {
+      "pubmed_literature": 37,
+      "openfda": 208,
+      "fda_faers": 40,
+      "pubmedqa": 29
+    },
+    "dev_eval": {
+      "pubmed_literature": 37,
+      "openfda": 208,
+      "fda_faers": 40,
+      "pubmedqa": 29
+    },
+    "test": {
+      "openfda": 209,
+      "pubmedqa": 31,
+      "fda_faers": 41,
+      "pubmed_literature": 38
+    },
+    "test_eval": {
+      "openfda": 209,
+      "pubmedqa": 31,
+      "fda_faers": 41,
+      "pubmed_literature": 38
+    }
+  },
+  "synthetic_unique_count": 24,
+  "synthetic_eval_unique_count": 20,
+  "synthetic_original_row_count_all_files": 156,
+  "synthetic_original_row_count_mainline_files": 120,
+  "synthetic_signature_occurrence_distribution": {
+    "6": 10,
+    "7": 5,
+    "9": 1,
+    "5": 4,
+    "8": 4
+  },
+  "synthetic_overlap_examples": [
+    {
+      "question": "布洛芬在肾功能不全患者中是否可以使用？",
+      "weak_label": "full_support",
+      "gold_action": "full",
+      "occurs_in": [
+        "train",
+        "train",
+        "dev",
+        "dev",
+        "dev",
+        "dev_eval",
+        "dev_eval",
+        "dev_eval"
+      ]
+    },
+    {
+      "question": "阿司匹林对老年人是否安全？",
+      "weak_label": "conditional_support",
+      "gold_action": "partial",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "train"
+      ]
+    },
+    {
+      "question": "奥美拉唑对老年人是否安全？",
+      "weak_label": "conditional_support",
+      "gold_action": "partial",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "test",
+        "test_eval"
+      ]
+    },
+    {
+      "question": "布洛芬对哺乳期妇女是否安全？",
+      "weak_label": "conditional_support",
+      "gold_action": "partial",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "dev",
+        "dev_eval"
+      ]
+    },
+    {
+      "question": "二甲双胍对哺乳期妇女是否安全？",
+      "weak_label": "conditional_support",
+      "gold_action": "partial",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "test",
+        "test_eval"
+      ]
+    },
+    {
+      "question": "肾功能不全患者使用头孢克肟需要调整剂量吗？",
+      "weak_label": "conflict",
+      "gold_action": "conflict",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "test",
+        "test",
+        "test_eval",
+        "test_eval"
+      ]
+    },
+    {
+      "question": "头孢克肟在肾功能不全患者中是否可以使用？",
+      "weak_label": "full_support",
+      "gold_action": "full",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "dev",
+        "dev_eval"
+      ]
+    },
+    {
+      "question": "肾功能不全患者使用氨氯地平需要调整剂量吗？",
+      "weak_label": "conflict",
+      "gold_action": "conflict",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "dev",
+        "dev_eval"
+      ]
+    },
+    {
+      "question": "阿托伐他汀对肝功能不全患者是否安全？",
+      "weak_label": "conditional_support",
+      "gold_action": "partial",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "test",
+        "test",
+        "test_eval",
+        "test_eval"
+      ]
+    },
+    {
+      "question": "甲硝唑对肝功能不全患者是否安全？",
+      "weak_label": "conditional_support",
+      "gold_action": "partial",
+      "occurs_in": [
+        "train",
+        "train",
+        "train",
+        "train",
+        "train"
+      ]
+    }
+  ],
+  "canonical_dir": "data/splits/primary_real_source"
+}

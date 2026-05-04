@@ -1,0 +1,465 @@
+{
+  "split_dir": "data\\splits_candidates\\r009_real_source_mainline_v1",
+  "variants": {
+    "dev": {
+      "baseline_action_accuracy": 0.9203821656050956,
+      "baseline_action_counts": {
+        "partial": 154,
+        "full": 148,
+        "conflict": 12
+      },
+      "label_fields_removed": {
+        "action_accuracy_vs_gold": 0.9203821656050956,
+        "action_differences_vs_baseline": 0,
+        "action_counts": {
+          "partial": 154,
+          "full": 148,
+          "conflict": 12
+        },
+        "examples": []
+      },
+      "root_claim_type_removed": {
+        "action_accuracy_vs_gold": 0.910828025477707,
+        "action_differences_vs_baseline": 3,
+        "action_counts": {
+          "partial": 151,
+          "full": 151,
+          "conflict": 12
+        },
+        "examples": [
+          {
+            "idx": 28,
+            "qid": "32286940",
+            "question": "Clinical Pharmacokinetics of Propranolol Hydrochloride？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 200,
+            "qid": "32990533",
+            "question": "Pharmacokinetic Drug-drug Interaction of Antibiotics Used in Sepsis Care in China.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 215,
+            "qid": "32065376",
+            "question": "Silymarin as Supportive Treatment in Liver Diseases？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "indication",
+            "source_type": "pubmed_literature"
+          }
+        ]
+      },
+      "claim_question_intent_removed": {
+        "action_accuracy_vs_gold": 0.9203821656050956,
+        "action_differences_vs_baseline": 0,
+        "action_counts": {
+          "partial": 154,
+          "full": 148,
+          "conflict": 12
+        },
+        "examples": []
+      },
+      "claim_type_and_intent_removed": {
+        "action_accuracy_vs_gold": 0.9044585987261147,
+        "action_differences_vs_baseline": 13,
+        "action_counts": {
+          "partial": 143,
+          "full": 160,
+          "conflict": 11
+        },
+        "examples": [
+          {
+            "idx": 10,
+            "qid": "",
+            "question": "Can the growth rate of a gallbladder polyp predict a neoplastic polyp?",
+            "gold": "conflict",
+            "base": "conflict",
+            "variant": "partial",
+            "weak_label": "conflict",
+            "root_claim_type": "indication",
+            "claim_intent": "research_question",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 25,
+            "qid": "",
+            "question": "Should direct mesocolon invasion be included in T4 for the staging of gastric cancer?",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "indication",
+            "claim_intent": "indication",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 28,
+            "qid": "32286940",
+            "question": "Clinical Pharmacokinetics of Propranolol Hydrochloride？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 51,
+            "qid": "39535297",
+            "question": "Tranexamic acid for preventing postpartum haemorrhage after caesarean section.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "lactation",
+            "claim_intent": "indication",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 53,
+            "qid": "37002327",
+            "question": "Dutch Pharmacogenetics Working Group (DPWG) guideline for the gene-drug interaction between CYP2D6, CYP3A4 and CYP1A2 and antipsychotics.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "interaction",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 81,
+            "qid": "",
+            "question": "Convulsions and retinal haemorrhage: should we look further?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "indication",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 189,
+            "qid": "",
+            "question": "Traumatic aortic injury: does the anatomy of the aortic arch influence aortic trauma severity?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "research_question",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 192,
+            "qid": "",
+            "question": "Does either obesity or OSA severity influence the response of autotitrating CPAP machines in very obese subjects?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "research_question",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 200,
+            "qid": "32990533",
+            "question": "Pharmacokinetic Drug-drug Interaction of Antibiotics Used in Sepsis Care in China.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 215,
+            "qid": "32065376",
+            "question": "Silymarin as Supportive Treatment in Liver Diseases？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "indication",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 258,
+            "qid": "",
+            "question": "Can tailored interventions increase mammography use among HMO women?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "indication",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 278,
+            "qid": "35697829",
+            "question": "Differential and shared genetic effects on kidney function between diabetic and non-diabetic individuals.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "indication",
+            "source_type": "pubmed_literature"
+          }
+        ]
+      }
+    },
+    "test": {
+      "baseline_action_accuracy": 0.8996865203761756,
+      "baseline_action_counts": {
+        "partial": 136,
+        "full": 170,
+        "conflict": 13
+      },
+      "label_fields_removed": {
+        "action_accuracy_vs_gold": 0.8996865203761756,
+        "action_differences_vs_baseline": 0,
+        "action_counts": {
+          "partial": 136,
+          "full": 170,
+          "conflict": 13
+        },
+        "examples": []
+      },
+      "root_claim_type_removed": {
+        "action_accuracy_vs_gold": 0.890282131661442,
+        "action_differences_vs_baseline": 3,
+        "action_counts": {
+          "partial": 133,
+          "full": 173,
+          "conflict": 13
+        },
+        "examples": [
+          {
+            "idx": 47,
+            "qid": "39252195",
+            "question": "Clinical pharmacokinetics and pharmacodynamics of nicardipine; a systematic review.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 51,
+            "qid": "37849071",
+            "question": "Clinical pharmacokinetics of nebivolol？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 117,
+            "qid": "38952487",
+            "question": "Clinical Pharmacokinetics of Semaglutide？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          }
+        ]
+      },
+      "claim_question_intent_removed": {
+        "action_accuracy_vs_gold": 0.8996865203761756,
+        "action_differences_vs_baseline": 0,
+        "action_counts": {
+          "partial": 136,
+          "full": 170,
+          "conflict": 13
+        },
+        "examples": []
+      },
+      "claim_type_and_intent_removed": {
+        "action_accuracy_vs_gold": 0.8808777429467085,
+        "action_differences_vs_baseline": 14,
+        "action_counts": {
+          "partial": 124,
+          "full": 180,
+          "conflict": 15
+        },
+        "examples": [
+          {
+            "idx": 29,
+            "qid": "",
+            "question": "Do nomograms designed to predict biochemical recurrence (BCR) do a better job of predicting more clinically relevant prostate cancer outcomes than BCR?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "conflict",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "research_question",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 41,
+            "qid": "33059010",
+            "question": "Meta-analysis on outcome-worsening comorbidities of COVID-19 and related potential drug-drug interactions.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "interaction",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 47,
+            "qid": "39252195",
+            "question": "Clinical pharmacokinetics and pharmacodynamics of nicardipine; a systematic review.？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 51,
+            "qid": "37849071",
+            "question": "Clinical pharmacokinetics of nebivolol？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 78,
+            "qid": "40701331",
+            "question": "Efficacy and Drug Interactions of Glaucoma Medications？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "interaction",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 117,
+            "qid": "38952487",
+            "question": "Clinical Pharmacokinetics of Semaglutide？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "dosage_adjustment",
+            "claim_intent": "pharmacokinetics",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 127,
+            "qid": "37740600",
+            "question": "Anticoagulant drug-drug interactions with cannabinoids？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "interaction",
+            "claim_intent": "interaction",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 171,
+            "qid": "",
+            "question": "Stretch-sensitive KCNQ1 mutation A link between genetic and environmental factors in the pathogenesis of atrial fibrillation?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "indication",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 195,
+            "qid": "",
+            "question": "Quality of life in lung cancer patients: does socioeconomic status matter?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "conflict",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "research_question",
+            "source_type": "pubmedqa"
+          },
+          {
+            "idx": 223,
+            "qid": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:\"spironolactone\"&limit=1",
+            "question": "spironolactone孕期能用吗？",
+            "gold": "full",
+            "base": "conflict",
+            "variant": "partial",
+            "weak_label": "full_support",
+            "root_claim_type": "pregnancy",
+            "claim_intent": "pregnancy",
+            "source_type": "openfda"
+          },
+          {
+            "idx": 246,
+            "qid": "38876762",
+            "question": "Cost-effectiveness of interventions for HIV/AIDS, malaria, syphilis, and tuberculosis in 128 countries？",
+            "gold": "partial",
+            "base": "partial",
+            "variant": "full",
+            "weak_label": "conditional_support",
+            "root_claim_type": "pregnancy",
+            "claim_intent": "indication",
+            "source_type": "pubmed_literature"
+          },
+          {
+            "idx": 258,
+            "qid": "",
+            "question": "Do communication disorders extend to musical messages?",
+            "gold": "full",
+            "base": "partial",
+            "variant": "conflict",
+            "weak_label": "full_support",
+            "root_claim_type": "indication",
+            "claim_intent": "research_question",
+            "source_type": "pubmedqa"
+          }
+        ]
+      }
+    }
+  }
+}

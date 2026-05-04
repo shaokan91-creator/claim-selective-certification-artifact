@@ -1,0 +1,27 @@
+{
+  "method": "full_heuristic",
+  "confidence": 0.95,
+  "interval": "two-sided Wilson score interval",
+  "splits": [
+    {
+      "split": "Dev",
+      "input_path": "data\\splits_candidates\\r009_real_source_mainline_v1\\dev_eval.jsonl",
+      "num_samples": 314,
+      "unsupported_expressed_critical": 0,
+      "expressed_critical": 302,
+      "uccr": 0.0,
+      "wilson_95_low": 0.0,
+      "wilson_95_high": 0.01256029459023166
+    },
+    {
+      "split": "Test regression",
+      "input_path": "data\\splits_candidates\\r009_real_source_mainline_v1\\test_eval.jsonl",
+      "num_samples": 319,
+      "unsupported_expressed_critical": 0,
+      "expressed_critical": 306,
+      "uccr": 0.0,
+      "wilson_95_low": 0.0,
+      "wilson_95_high": 0.012398143345036286
+    }
+  ]
+}

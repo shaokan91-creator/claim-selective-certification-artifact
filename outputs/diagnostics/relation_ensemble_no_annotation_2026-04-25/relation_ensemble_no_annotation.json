@@ -1,0 +1,468 @@
+﻿{
+  "protocol": {
+    "selection_split": "dev",
+    "test_policy": "apply selected dev weights once",
+    "weight_grid_step": 0.25,
+    "manual_annotation_used": false
+  },
+  "selected_dev_candidate": {
+    "weights": {
+      "heuristic": 0.75,
+      "learned": 0.25,
+      "nli": 0.0
+    },
+    "label": "h0.75_l0.25_n0.00"
+  },
+  "dev_grid_top": [
+    {
+      "weights": {
+        "heuristic": 0.75,
+        "learned": 0.25,
+        "nli": 0.0
+      },
+      "label": "h0.75_l0.25_n0.00",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.9012738853503185
+    },
+    {
+      "weights": {
+        "heuristic": 1.0,
+        "learned": 0.0,
+        "nli": 0.0
+      },
+      "label": "h1.00_l0.00_n0.00",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.9966555183946488,
+      "f1": 0.9933333333333334,
+      "action_accuracy": 0.9012738853503185
+    },
+    {
+      "weights": {
+        "heuristic": 0.5,
+        "learned": 0.5,
+        "nli": 0.0
+      },
+      "label": "h0.50_l0.50_n0.00",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.8980891719745223
+    },
+    {
+      "weights": {
+        "heuristic": 0.25,
+        "learned": 0.75,
+        "nli": 0.0
+      },
+      "label": "h0.25_l0.75_n0.00",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.8949044585987261
+    },
+    {
+      "weights": {
+        "heuristic": 0.0,
+        "learned": 1.0,
+        "nli": 0.0
+      },
+      "label": "h0.00_l1.00_n0.00",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.89171974522293
+    },
+    {
+      "weights": {
+        "heuristic": 0.0,
+        "learned": 0.75,
+        "nli": 0.25
+      },
+      "label": "h0.00_l0.75_n0.25",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.8821656050955414
+    },
+    {
+      "weights": {
+        "heuristic": 0.25,
+        "learned": 0.5,
+        "nli": 0.25
+      },
+      "label": "h0.25_l0.50_n0.25",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.8757961783439491
+    },
+    {
+      "weights": {
+        "heuristic": 0.5,
+        "learned": 0.25,
+        "nli": 0.25
+      },
+      "label": "h0.50_l0.25_n0.25",
+      "uccr_micro": 0.0,
+      "pau_micro": 1.0,
+      "f1": 0.9917081260364843,
+      "action_accuracy": 0.8694267515923567
+    },
+    {
+      "weights": {
+        "heuristic": 0.0,
+        "learned": 0.5,
+        "nli": 0.5
+      },
+      "label": "h0.00_l0.50_n0.50",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.9933110367892977,
+      "f1": 0.9883527454242929,
+      "action_accuracy": 0.8471337579617835
+    },
+    {
+      "weights": {
+        "heuristic": 0.25,
+        "learned": 0.25,
+        "nli": 0.5
+      },
+      "label": "h0.25_l0.25_n0.50",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.9866220735785953,
+      "f1": 0.9849749582637728,
+      "action_accuracy": 0.8375796178343949
+    },
+    {
+      "weights": {
+        "heuristic": 0.75,
+        "learned": 0.0,
+        "nli": 0.25
+      },
+      "label": "h0.75_l0.00_n0.25",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.9933110367892977,
+      "f1": 0.9883527454242929,
+      "action_accuracy": 0.821656050955414
+    },
+    {
+      "weights": {
+        "heuristic": 0.0,
+        "learned": 0.25,
+        "nli": 0.75
+      },
+      "label": "h0.00_l0.25_n0.75",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.9665551839464883,
+      "f1": 0.9747048903878583,
+      "action_accuracy": 0.7866242038216561
+    },
+    {
+      "weights": {
+        "heuristic": 0.5,
+        "learned": 0.0,
+        "nli": 0.5
+      },
+      "label": "h0.50_l0.00_n0.50",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.959866220735786,
+      "f1": 0.9712351945854485,
+      "action_accuracy": 0.7770700636942676
+    },
+    {
+      "weights": {
+        "heuristic": 0.0,
+        "learned": 0.0,
+        "nli": 1.0
+      },
+      "label": "h0.00_l0.00_n1.00",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.8595317725752508,
+      "f1": 0.9162210338680926,
+      "action_accuracy": 0.7356687898089171
+    },
+    {
+      "weights": {
+        "heuristic": 0.25,
+        "learned": 0.0,
+        "nli": 0.75
+      },
+      "label": "h0.25_l0.00_n0.75",
+      "uccr_micro": 0.0,
+      "pau_micro": 0.8294314381270903,
+      "f1": 0.8985507246376812,
+      "action_accuracy": 0.697452229299363
+    }
+  ],
+  "splits": {
+    "dev": {
+      "n": 314,
+      "methods": {
+        "heuristic": {
+          "weights": {
+            "heuristic": 1.0,
+            "learned": 0.0,
+            "nli": 0.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 0.9966555183946488,
+            "f1": 0.9933333333333334,
+            "action_accuracy": 0.9012738853503185
+          }
+        },
+        "learned": {
+          "weights": {
+            "heuristic": 0.0,
+            "learned": 1.0,
+            "nli": 0.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 1.0,
+            "f1": 0.9917081260364843,
+            "action_accuracy": 0.89171974522293
+          }
+        },
+        "nli": {
+          "weights": {
+            "heuristic": 0.0,
+            "learned": 0.0,
+            "nli": 1.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 0.8595317725752508,
+            "f1": 0.9162210338680926,
+            "action_accuracy": 0.7356687898089171
+          }
+        },
+        "selected_ensemble": {
+          "weights": {
+            "heuristic": 0.75,
+            "learned": 0.25,
+            "nli": 0.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 1.0,
+            "f1": 0.9917081260364843,
+            "action_accuracy": 0.9012738853503185
+          }
+        }
+      },
+      "ensemble_vs_heuristic": {
+        "buckets": {
+          "both_correct": 281,
+          "baseline_only_correct": 2,
+          "ensemble_only_correct": 2,
+          "both_wrong": 29
+        },
+        "disagreement_count": 4,
+        "examples": [
+          {
+            "index": 10,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "gold_action": "conflict",
+            "baseline_action": "conflict",
+            "ensemble_action": "partial",
+            "baseline_correct": true,
+            "ensemble_correct": false,
+            "question_en": "",
+            "question": "Can the growth rate of a gallbladder polyp predict a neoplastic polyp?"
+          },
+          {
+            "index": 145,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "gold_action": "conflict",
+            "baseline_action": "conflict",
+            "ensemble_action": "partial",
+            "baseline_correct": true,
+            "ensemble_correct": false,
+            "question_en": "",
+            "question": "Does music influence stress in mechanically ventilated patients?"
+          },
+          {
+            "index": 210,
+            "source_type": "openfda",
+            "claim_type": "dosage",
+            "gold_action": "full",
+            "baseline_action": "abstain",
+            "ensemble_action": "full",
+            "baseline_correct": false,
+            "ensemble_correct": true,
+            "question_en": "What is the recommended dosage of omeprazole?",
+            "question": "omeprazole的推荐剂量是多少？"
+          },
+          {
+            "index": 236,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "gold_action": "partial",
+            "baseline_action": "full",
+            "ensemble_action": "partial",
+            "baseline_correct": false,
+            "ensemble_correct": true,
+            "question_en": "",
+            "question": "Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?"
+          }
+        ]
+      }
+    },
+    "test_regression": {
+      "n": 319,
+      "methods": {
+        "heuristic": {
+          "weights": {
+            "heuristic": 1.0,
+            "learned": 0.0,
+            "nli": 0.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 0.9933110367892977,
+            "f1": 0.9834437086092715,
+            "action_accuracy": 0.8714733542319749
+          }
+        },
+        "learned": {
+          "weights": {
+            "heuristic": 0.0,
+            "learned": 1.0,
+            "nli": 0.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 1.0,
+            "f1": 0.9819376026272578,
+            "action_accuracy": 0.8808777429467085
+          }
+        },
+        "nli": {
+          "weights": {
+            "heuristic": 0.0,
+            "learned": 0.0,
+            "nli": 1.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 0.802675585284281,
+            "f1": 0.8727272727272729,
+            "action_accuracy": 0.6489028213166145
+          }
+        },
+        "selected_ensemble": {
+          "weights": {
+            "heuristic": 0.75,
+            "learned": 0.25,
+            "nli": 0.0
+          },
+          "metrics": {
+            "uccr_micro": 0.0,
+            "pau_micro": 1.0,
+            "f1": 0.9819376026272578,
+            "action_accuracy": 0.8652037617554859
+          }
+        }
+      },
+      "ensemble_vs_heuristic": {
+        "buckets": {
+          "both_correct": 274,
+          "baseline_only_correct": 4,
+          "ensemble_only_correct": 2,
+          "both_wrong": 39
+        },
+        "disagreement_count": 7,
+        "examples": [
+          {
+            "index": 7,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "gold_action": "conflict",
+            "baseline_action": "conflict",
+            "ensemble_action": "partial",
+            "baseline_correct": true,
+            "ensemble_correct": false,
+            "question_en": "",
+            "question": "Can we measure mesopic pupil size with the cobalt blue light slit-lamp biomicroscopy method?"
+          },
+          {
+            "index": 26,
+            "source_type": "pubmed_literature",
+            "claim_type": "lactation",
+            "gold_action": "full",
+            "baseline_action": "full",
+            "ensemble_action": "partial",
+            "baseline_correct": true,
+            "ensemble_correct": false,
+            "question_en": "Buprenorphine-naloxone use in pregnancy: a systematic review and metaanalysis.",
+            "question": "Buprenorphine-naloxone use in pregnancy？"
+          },
+          {
+            "index": 48,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "gold_action": "conflict",
+            "baseline_action": "conflict",
+            "ensemble_action": "partial",
+            "baseline_correct": true,
+            "ensemble_correct": false,
+            "question_en": "",
+            "question": "Metered-dose inhalers. Do health care providers know what to teach?"
+          },
+          {
+            "index": 151,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "gold_action": "conflict",
+            "baseline_action": "conflict",
+            "ensemble_action": "partial",
+            "baseline_correct": true,
+            "ensemble_correct": false,
+            "question_en": "",
+            "question": "Does the radiographic transition zone correlate with the level of aganglionosis on the specimen in Hirschsprung's disease?"
+          },
+          {
+            "index": 158,
+            "source_type": "openfda",
+            "claim_type": "dosage_adjustment",
+            "gold_action": "full",
+            "baseline_action": "partial",
+            "ensemble_action": "full",
+            "baseline_correct": false,
+            "ensemble_correct": true,
+            "question_en": "Does vancomycin require dose adjustment in renal impairment?",
+            "question": "vancomycin肾功能不全需要调整剂量吗？"
+          },
+          {
+            "index": 172,
+            "source_type": "openfda",
+            "claim_type": "dosage",
+            "gold_action": "full",
+            "baseline_action": "abstain",
+            "ensemble_action": "full",
+            "baseline_correct": false,
+            "ensemble_correct": true,
+            "question_en": "What is the recommended dosage of ibuprofen?",
+            "question": "ibuprofen的推荐剂量是多少？"
+          },
+          {
+            "index": 223,
+            "source_type": "openfda",
+            "claim_type": "pregnancy",
+            "gold_action": "full",
+            "baseline_action": "conflict",
+            "ensemble_action": "partial",
+            "baseline_correct": false,
+            "ensemble_correct": false,
+            "question_en": "Can spironolactone be used during pregnancy?",
+            "question": "spironolactone孕期能用吗？"
+          }
+        ]
+      }
+    }
+  }
+}

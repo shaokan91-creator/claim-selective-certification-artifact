@@ -1,0 +1,906 @@
+{
+  "global": {
+    "default_action": "full",
+    "num_train_keys": 1,
+    "train_counts_by_key": {
+      "__all__": {
+        "full": 840,
+        "conflict": 99,
+        "partial": 531
+      }
+    },
+    "dev": {
+      "action_accuracy": 0.4968152866242038,
+      "coverage": 1.0,
+      "num_samples": 314,
+      "confusion": {
+        "partial": {
+          "full": 143
+        },
+        "full": {
+          "full": 156
+        },
+        "conflict": {
+          "full": 15
+        }
+      },
+      "top_keys": {
+        "__all__": 314
+      }
+    },
+    "test": {
+      "action_accuracy": 0.5862068965517241,
+      "coverage": 1.0,
+      "num_samples": 319,
+      "confusion": {
+        "partial": {
+          "full": 112
+        },
+        "full": {
+          "full": 187
+        },
+        "conflict": {
+          "full": 20
+        }
+      },
+      "top_keys": {
+        "__all__": 319
+      }
+    }
+  },
+  "intent": {
+    "default_action": "full",
+    "num_train_keys": 28,
+    "train_counts_by_key": {
+      "dosage_adjustment": {
+        "full": 30
+      },
+      "adverse_reaction": {
+        "full": 93,
+        "conflict": 1
+      },
+      "indication": {
+        "conflict": 28,
+        "partial": 28,
+        "full": 92
+      },
+      "driving_safety": {
+        "partial": 47,
+        "conflict": 1,
+        "full": 1
+      },
+      "contraindication": {
+        "full": 94,
+        "conflict": 2
+      },
+      "treatment_duration": {
+        "partial": 50
+      },
+      "patient_counseling": {
+        "full": 39
+      },
+      "storage": {
+        "full": 48
+      },
+      "alcohol_interaction": {
+        "conflict": 44
+      },
+      "pregnancy": {
+        "full": 28,
+        "conflict": 5,
+        "partial": 29
+      },
+      "overdose_management": {
+        "full": 49
+      },
+      "adverse_reaction_specific": {
+        "full": 44
+      },
+      "research_question": {
+        "full": 15,
+        "conflict": 4,
+        "partial": 5
+      },
+      "lactation": {
+        "partial": 9,
+        "full": 10,
+        "conflict": 2
+      },
+      "special_population": {
+        "full": 8,
+        "partial": 18,
+        "conflict": 2
+      },
+      "evidence_synthesis": {
+        "partial": 80,
+        "full": 9,
+        "conflict": 1
+      },
+      "interaction": {
+        "full": 46,
+        "partial": 20,
+        "conflict": 8
+      },
+      "dosage": {
+        "full": 54,
+        "conflict": 1
+      },
+      "overdose": {
+        "partial": 41
+      },
+      "missed_dose": {
+        "partial": 50
+      },
+      "drug_efficacy": {
+        "partial": 14,
+        "full": 3
+      },
+      "administration": {
+        "full": 93,
+        "partial": 3
+      },
+      "adverse_reaction_frequency": {
+        "partial": 51
+      },
+      "pharmacokinetics": {
+        "partial": 6,
+        "full": 40
+      },
+      "monitoring": {
+        "partial": 40,
+        "full": 1
+      },
+      "food_interaction": {
+        "partial": 40
+      },
+      "mechanism_of_action": {
+        "full": 34
+      },
+      "abuse_potential": {
+        "full": 9
+      }
+    },
+    "dev": {
+      "action_accuracy": 0.9012738853503185,
+      "coverage": 1.0,
+      "num_samples": 314,
+      "confusion": {
+        "partial": {
+          "partial": 122,
+          "full": 21
+        },
+        "full": {
+          "full": 151,
+          "partial": 5
+        },
+        "conflict": {
+          "full": 5,
+          "conflict": 10
+        }
+      },
+      "top_keys": {
+        "indication": 32,
+        "contraindication": 23,
+        "adverse_reaction": 21,
+        "monitoring": 20,
+        "interaction": 16,
+        "evidence_synthesis": 16,
+        "overdose": 15,
+        "administration": 14,
+        "treatment_duration": 14,
+        "missed_dose": 12,
+        "food_interaction": 12,
+        "adverse_reaction_frequency": 11
+      }
+    },
+    "test": {
+      "action_accuracy": 0.8934169278996865,
+      "coverage": 1.0,
+      "num_samples": 319,
+      "confusion": {
+        "partial": {
+          "partial": 98,
+          "full": 14
+        },
+        "full": {
+          "full": 178,
+          "partial": 9
+        },
+        "conflict": {
+          "full": 7,
+          "conflict": 9,
+          "partial": 4
+        }
+      },
+      "top_keys": {
+        "indication": 28,
+        "adverse_reaction": 19,
+        "administration": 19,
+        "evidence_synthesis": 17,
+        "adverse_reaction_specific": 15,
+        "interaction": 15,
+        "pregnancy": 15,
+        "contraindication": 15,
+        "pharmacokinetics": 13,
+        "storage": 13,
+        "research_question": 12,
+        "dosage": 12
+      }
+    }
+  },
+  "root_claim_type": {
+    "default_action": "full",
+    "num_train_keys": 28,
+    "train_counts_by_key": {
+      "dosage_adjustment": {
+        "full": 32,
+        "partial": 16
+      },
+      "serious_adverse_reaction": {
+        "full": 49
+      },
+      "indication": {
+        "conflict": 40,
+        "partial": 25,
+        "full": 74
+      },
+      "driving_safety": {
+        "partial": 47
+      },
+      "contraindication": {
+        "full": 94
+      },
+      "treatment_duration": {
+        "partial": 49
+      },
+      "patient_counseling": {
+        "full": 39
+      },
+      "storage": {
+        "full": 48
+      },
+      "alcohol_interaction": {
+        "conflict": 44
+      },
+      "adverse_reaction_specific": {
+        "full": 45
+      },
+      "pregnancy": {
+        "full": 27,
+        "partial": 34,
+        "conflict": 3
+      },
+      "overdose_management": {
+        "full": 49
+      },
+      "adverse_reaction": {
+        "full": 89,
+        "partial": 23
+      },
+      "lactation": {
+        "partial": 20,
+        "full": 10,
+        "conflict": 2
+      },
+      "special_population": {
+        "partial": 38,
+        "full": 6
+      },
+      "interaction": {
+        "full": 47,
+        "partial": 37,
+        "conflict": 9
+      },
+      "dosage": {
+        "full": 54
+      },
+      "overdose": {
+        "partial": 41
+      },
+      "missed_dose": {
+        "partial": 50
+      },
+      "drug_efficacy": {
+        "partial": 22,
+        "full": 3,
+        "conflict": 1
+      },
+      "administration": {
+        "full": 50
+      },
+      "special_populations": {
+        "full": 42
+      },
+      "adverse_reaction_frequency": {
+        "partial": 50
+      },
+      "monitoring": {
+        "partial": 39
+      },
+      "pharmacokinetics": {
+        "full": 39
+      },
+      "food_interaction": {
+        "partial": 40
+      },
+      "mechanism_of_action": {
+        "full": 34
+      },
+      "abuse_potential": {
+        "full": 9
+      }
+    },
+    "dev": {
+      "action_accuracy": 0.8821656050955414,
+      "coverage": 1.0,
+      "num_samples": 314,
+      "confusion": {
+        "partial": {
+          "full": 27,
+          "partial": 116
+        },
+        "full": {
+          "full": 151,
+          "partial": 5
+        },
+        "conflict": {
+          "full": 5,
+          "conflict": 10
+        }
+      },
+      "top_keys": {
+        "indication": 29,
+        "adverse_reaction": 24,
+        "contraindication": 23,
+        "monitoring": 20,
+        "interaction": 19,
+        "overdose": 15,
+        "treatment_duration": 13,
+        "missed_dose": 12,
+        "food_interaction": 12,
+        "adverse_reaction_specific": 12,
+        "adverse_reaction_frequency": 11,
+        "patient_counseling": 11
+      }
+    },
+    "test": {
+      "action_accuracy": 0.8808777429467085,
+      "coverage": 1.0,
+      "num_samples": 319,
+      "confusion": {
+        "partial": {
+          "partial": 93,
+          "full": 19
+        },
+        "full": {
+          "full": 179,
+          "partial": 8
+        },
+        "conflict": {
+          "full": 10,
+          "conflict": 9,
+          "partial": 1
+        }
+      },
+      "top_keys": {
+        "adverse_reaction": 32,
+        "indication": 31,
+        "interaction": 17,
+        "contraindication": 15,
+        "pregnancy": 14,
+        "storage": 13,
+        "dosage": 12,
+        "administration": 12,
+        "overdose": 11,
+        "dosage_adjustment": 11,
+        "food_interaction": 11,
+        "adverse_reaction_specific": 11
+      }
+    }
+  },
+  "source_type": {
+    "default_action": "full",
+    "num_train_keys": 4,
+    "train_counts_by_key": {
+      "openfda": {
+        "full": 613,
+        "partial": 300,
+        "conflict": 57
+      },
+      "fda_faers": {
+        "full": 138,
+        "partial": 50
+      },
+      "pubmedqa": {
+        "conflict": 40,
+        "partial": 25,
+        "full": 74
+      },
+      "pubmed_literature": {
+        "partial": 156,
+        "full": 15,
+        "conflict": 2
+      }
+    },
+    "dev": {
+      "action_accuracy": 0.60828025477707,
+      "coverage": 1.0,
+      "num_samples": 314,
+      "confusion": {
+        "partial": {
+          "partial": 36,
+          "full": 107
+        },
+        "full": {
+          "full": 155,
+          "partial": 1
+        },
+        "conflict": {
+          "full": 15
+        }
+      },
+      "top_keys": {
+        "openfda": 208,
+        "fda_faers": 40,
+        "pubmed_literature": 37,
+        "pubmedqa": 29
+      }
+    },
+    "test": {
+      "action_accuracy": 0.6865203761755486,
+      "coverage": 1.0,
+      "num_samples": 319,
+      "confusion": {
+        "partial": {
+          "full": 77,
+          "partial": 35
+        },
+        "full": {
+          "full": 184,
+          "partial": 3
+        },
+        "conflict": {
+          "full": 20
+        }
+      },
+      "top_keys": {
+        "openfda": 209,
+        "fda_faers": 41,
+        "pubmed_literature": 38,
+        "pubmedqa": 31
+      }
+    }
+  },
+  "source_type+intent": {
+    "default_action": "full",
+    "num_train_keys": 49,
+    "train_counts_by_key": {
+      "('openfda', 'dosage_adjustment')": {
+        "full": 30
+      },
+      "('fda_faers', 'adverse_reaction')": {
+        "full": 49
+      },
+      "('pubmedqa', 'indication')": {
+        "conflict": 27,
+        "partial": 17,
+        "full": 46
+      },
+      "('openfda', 'driving_safety')": {
+        "partial": 47
+      },
+      "('openfda', 'contraindication')": {
+        "full": 94
+      },
+      "('openfda', 'treatment_duration')": {
+        "partial": 49
+      },
+      "('openfda', 'patient_counseling')": {
+        "full": 39
+      },
+      "('openfda', 'storage')": {
+        "full": 48
+      },
+      "('openfda', 'alcohol_interaction')": {
+        "conflict": 44
+      },
+      "('fda_faers', 'indication')": {
+        "full": 44
+      },
+      "('openfda', 'pregnancy')": {
+        "full": 27,
+        "partial": 13,
+        "conflict": 3
+      },
+      "('openfda', 'overdose_management')": {
+        "full": 49
+      },
+      "('fda_faers', 'adverse_reaction_specific')": {
+        "full": 44
+      },
+      "('pubmedqa', 'research_question')": {
+        "full": 15,
+        "conflict": 4,
+        "partial": 5
+      },
+      "('openfda', 'adverse_reaction')": {
+        "full": 44
+      },
+      "('openfda', 'lactation')": {
+        "partial": 8,
+        "full": 10,
+        "conflict": 2
+      },
+      "('pubmedqa', 'special_population')": {
+        "full": 7,
+        "conflict": 2
+      },
+      "('pubmed_literature', 'evidence_synthesis')": {
+        "partial": 80,
+        "full": 9,
+        "conflict": 1
+      },
+      "('openfda', 'interaction')": {
+        "full": 44,
+        "conflict": 8,
+        "partial": 13
+      },
+      "('openfda', 'dosage')": {
+        "full": 54
+      },
+      "('openfda', 'overdose')": {
+        "partial": 41
+      },
+      "('pubmed_literature', 'special_population')": {
+        "partial": 18,
+        "full": 1
+      },
+      "('openfda', 'missed_dose')": {
+        "partial": 50
+      },
+      "('pubmed_literature', 'indication')": {
+        "partial": 11,
+        "full": 2,
+        "conflict": 1
+      },
+      "('pubmed_literature', 'drug_efficacy')": {
+        "partial": 12,
+        "full": 1
+      },
+      "('openfda', 'administration')": {
+        "full": 92
+      },
+      "('pubmedqa', 'contraindication')": {
+        "conflict": 2
+      },
+      "('pubmed_literature', 'interaction')": {
+        "partial": 7,
+        "full": 1
+      },
+      "('fda_faers', 'adverse_reaction_frequency')": {
+        "partial": 50
+      },
+      "('pubmedqa', 'pregnancy')": {
+        "conflict": 2,
+        "full": 1
+      },
+      "('fda_faers', 'interaction')": {
+        "full": 1
+      },
+      "('pubmed_literature', 'pharmacokinetics')": {
+        "partial": 6,
+        "full": 1
+      },
+      "('openfda', 'monitoring')": {
+        "partial": 39
+      },
+      "('pubmed_literature', 'pregnancy')": {
+        "partial": 16
+      },
+      "('openfda', 'pharmacokinetics')": {
+        "full": 39
+      },
+      "('pubmedqa', 'administration')": {
+        "partial": 1,
+        "full": 1
+      },
+      "('openfda', 'food_interaction')": {
+        "partial": 40
+      },
+      "('pubmed_literature', 'adverse_reaction_frequency')": {
+        "partial": 1
+      },
+      "('pubmedqa', 'driving_safety')": {
+        "conflict": 1,
+        "full": 1
+      },
+      "('pubmedqa', 'adverse_reaction')": {
+        "conflict": 1
+      },
+      "('openfda', 'mechanism_of_action')": {
+        "full": 34
+      },
+      "('pubmedqa', 'drug_efficacy')": {
+        "full": 2,
+        "partial": 2
+      },
+      "('pubmed_literature', 'lactation')": {
+        "partial": 1
+      },
+      "('openfda', 'abuse_potential')": {
+        "full": 9
+      },
+      "('pubmed_literature', 'monitoring')": {
+        "partial": 1
+      },
+      "('pubmed_literature', 'treatment_duration')": {
+        "partial": 1
+      },
+      "('pubmed_literature', 'administration')": {
+        "partial": 2
+      },
+      "('pubmedqa', 'dosage')": {
+        "conflict": 1
+      },
+      "('pubmedqa', 'monitoring')": {
+        "full": 1
+      }
+    },
+    "dev": {
+      "action_accuracy": 0.9299363057324841,
+      "coverage": 0.9904458598726115,
+      "num_samples": 314,
+      "confusion": {
+        "partial": {
+          "partial": 127,
+          "full": 15,
+          "conflict": 1
+        },
+        "full": {
+          "full": 155,
+          "partial": 1
+        },
+        "conflict": {
+          "full": 5,
+          "conflict": 10
+        }
+      },
+      "top_keys": {
+        "('openfda', 'contraindication')": 23,
+        "('openfda', 'monitoring')": 20,
+        "('pubmed_literature', 'evidence_synthesis')": 16,
+        "('openfda', 'overdose')": 15,
+        "('pubmedqa', 'indication')": 15,
+        "('openfda', 'interaction')": 15,
+        "('openfda', 'administration')": 14,
+        "('openfda', 'treatment_duration')": 13,
+        "('openfda', 'adverse_reaction')": 12,
+        "('openfda', 'missed_dose')": 12,
+        "('openfda', 'food_interaction')": 12,
+        "('fda_faers', 'indication')": 12
+      }
+    },
+    "test": {
+      "action_accuracy": 0.9310344827586207,
+      "coverage": 0.9968652037617555,
+      "num_samples": 319,
+      "confusion": {
+        "partial": {
+          "partial": 103,
+          "full": 9
+        },
+        "full": {
+          "full": 184,
+          "partial": 3
+        },
+        "conflict": {
+          "full": 10,
+          "conflict": 10
+        }
+      },
+      "top_keys": {
+        "('openfda', 'administration')": 19,
+        "('pubmed_literature', 'evidence_synthesis')": 17,
+        "('pubmedqa', 'indication')": 15,
+        "('fda_faers', 'adverse_reaction_specific')": 15,
+        "('openfda', 'contraindication')": 15,
+        "('openfda', 'storage')": 13,
+        "('pubmedqa', 'research_question')": 12,
+        "('openfda', 'interaction')": 12,
+        "('openfda', 'dosage')": 12,
+        "('openfda', 'overdose')": 11,
+        "('openfda', 'adverse_reaction')": 11,
+        "('openfda', 'food_interaction')": 11
+      }
+    }
+  },
+  "source_type+root_claim_type": {
+    "default_action": "full",
+    "num_train_keys": 34,
+    "train_counts_by_key": {
+      "('openfda', 'dosage_adjustment')": {
+        "full": 30
+      },
+      "('fda_faers', 'serious_adverse_reaction')": {
+        "full": 49
+      },
+      "('pubmedqa', 'indication')": {
+        "conflict": 40,
+        "partial": 25,
+        "full": 74
+      },
+      "('openfda', 'driving_safety')": {
+        "partial": 47
+      },
+      "('openfda', 'contraindication')": {
+        "full": 94
+      },
+      "('openfda', 'treatment_duration')": {
+        "partial": 49
+      },
+      "('openfda', 'patient_counseling')": {
+        "full": 39
+      },
+      "('openfda', 'storage')": {
+        "full": 48
+      },
+      "('openfda', 'alcohol_interaction')": {
+        "conflict": 44
+      },
+      "('fda_faers', 'adverse_reaction_specific')": {
+        "full": 45
+      },
+      "('openfda', 'pregnancy')": {
+        "full": 27,
+        "partial": 13,
+        "conflict": 3
+      },
+      "('openfda', 'overdose_management')": {
+        "full": 49
+      },
+      "('fda_faers', 'adverse_reaction')": {
+        "full": 44
+      },
+      "('openfda', 'adverse_reaction')": {
+        "full": 44
+      },
+      "('openfda', 'lactation')": {
+        "partial": 8,
+        "full": 10,
+        "conflict": 2
+      },
+      "('pubmed_literature', 'special_population')": {
+        "partial": 38,
+        "full": 6
+      },
+      "('openfda', 'interaction')": {
+        "full": 44,
+        "conflict": 8,
+        "partial": 13
+      },
+      "('openfda', 'dosage')": {
+        "full": 54
+      },
+      "('openfda', 'overdose')": {
+        "partial": 41
+      },
+      "('openfda', 'missed_dose')": {
+        "partial": 50
+      },
+      "('pubmed_literature', 'dosage_adjustment')": {
+        "partial": 16,
+        "full": 2
+      },
+      "('pubmed_literature', 'drug_efficacy')": {
+        "partial": 22,
+        "full": 3,
+        "conflict": 1
+      },
+      "('openfda', 'administration')": {
+        "full": 50
+      },
+      "('openfda', 'special_populations')": {
+        "full": 42
+      },
+      "('pubmed_literature', 'interaction')": {
+        "partial": 24,
+        "full": 3,
+        "conflict": 1
+      },
+      "('fda_faers', 'adverse_reaction_frequency')": {
+        "partial": 50
+      },
+      "('openfda', 'monitoring')": {
+        "partial": 39
+      },
+      "('pubmed_literature', 'pregnancy')": {
+        "partial": 21
+      },
+      "('openfda', 'pharmacokinetics')": {
+        "full": 39
+      },
+      "('pubmed_literature', 'adverse_reaction')": {
+        "partial": 23,
+        "full": 1
+      },
+      "('pubmed_literature', 'lactation')": {
+        "partial": 12
+      },
+      "('openfda', 'food_interaction')": {
+        "partial": 40
+      },
+      "('openfda', 'mechanism_of_action')": {
+        "full": 34
+      },
+      "('openfda', 'abuse_potential')": {
+        "full": 9
+      }
+    },
+    "dev": {
+      "action_accuracy": 0.9331210191082803,
+      "coverage": 1.0,
+      "num_samples": 314,
+      "confusion": {
+        "partial": {
+          "partial": 128,
+          "full": 15
+        },
+        "full": {
+          "full": 155,
+          "partial": 1
+        },
+        "conflict": {
+          "full": 5,
+          "conflict": 10
+        }
+      },
+      "top_keys": {
+        "('pubmedqa', 'indication')": 29,
+        "('openfda', 'contraindication')": 23,
+        "('openfda', 'monitoring')": 20,
+        "('openfda', 'overdose')": 15,
+        "('openfda', 'interaction')": 15,
+        "('openfda', 'treatment_duration')": 13,
+        "('openfda', 'adverse_reaction')": 12,
+        "('openfda', 'missed_dose')": 12,
+        "('openfda', 'food_interaction')": 12,
+        "('fda_faers', 'adverse_reaction_specific')": 12,
+        "('fda_faers', 'adverse_reaction_frequency')": 11,
+        "('openfda', 'patient_counseling')": 11
+      }
+    },
+    "test": {
+      "action_accuracy": 0.9278996865203761,
+      "coverage": 1.0,
+      "num_samples": 319,
+      "confusion": {
+        "partial": {
+          "partial": 103,
+          "full": 9
+        },
+        "full": {
+          "full": 184,
+          "partial": 3
+        },
+        "conflict": {
+          "full": 11,
+          "conflict": 9
+        }
+      },
+      "top_keys": {
+        "('pubmedqa', 'indication')": 31,
+        "('fda_faers', 'adverse_reaction')": 15,
+        "('openfda', 'contraindication')": 15,
+        "('openfda', 'storage')": 13,
+        "('openfda', 'interaction')": 12,
+        "('openfda', 'dosage')": 12,
+        "('openfda', 'administration')": 12,
+        "('openfda', 'overdose')": 11,
+        "('openfda', 'adverse_reaction')": 11,
+        "('openfda', 'food_interaction')": 11,
+        "('fda_faers', 'adverse_reaction_specific')": 11,
+        "('openfda', 'driving_safety')": 11
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+scikit-learn>=1.2.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Training utilities
+accelerate>=0.20.0
+tensorboard>=2.13.0
+
+# Evaluation
+seaborn>=0.12.0
+matplotlib>=3.7.0
+
+# Optional: for faster training
+# sentencepiece>=0.1.99
+# tokenizers>=0.13.0

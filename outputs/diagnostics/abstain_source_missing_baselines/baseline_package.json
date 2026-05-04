@@ -1,0 +1,199 @@
+{
+  "split_dir": "data\\stress_sets\\abstain_source_missing",
+  "dev": {
+    "vanilla_answer": {
+      "uccr_micro": 1.0,
+      "uccr_macro": 1.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 0.0,
+      "num_samples": 314,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "binary_answer_abstain": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 314,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "verifier_only": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 314,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "citation_only": {
+      "uccr_micro": 1.0,
+      "uccr_macro": 1.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 0.0,
+      "num_samples": 314,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "pragaura_style_proxy": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 314,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "claim_selective_nli_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 314,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_learned_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 314,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_full": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 314,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    }
+  },
+  "test_regression": {
+    "vanilla_answer": {
+      "uccr_micro": 1.0,
+      "uccr_macro": 1.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 0.0,
+      "num_samples": 319,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "binary_answer_abstain": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 319,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "verifier_only": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 319,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "citation_only": {
+      "uccr_micro": 1.0,
+      "uccr_macro": 1.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 0.0,
+      "num_samples": 319,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "pragaura_style_proxy": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 319,
+      "action_mapping_note": "answer->full, abstain->abstain"
+    },
+    "claim_selective_nli_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 319,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_learned_relation": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 319,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    },
+    "claim_selective_full": {
+      "uccr_micro": 0.0,
+      "uccr_macro": 0.0,
+      "pau_micro": 0.0,
+      "pau_macro": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "action_accuracy": 1.0,
+      "num_samples": 319,
+      "action_mapping_note": "native claim-selective full/partial/conflict/abstain"
+    }
+  }
+}

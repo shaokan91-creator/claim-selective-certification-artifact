@@ -1,0 +1,33 @@
+{
+  "protocol": "source_missing_counterfactual_v1",
+  "purpose": "Stress/smoke check for the abstain action when no retrieved evidence is available. Not a replacement for expert-labeled abstention evaluation.",
+  "source_split_dir": "data\\splits\\primary_real_source",
+  "splits": {
+    "dev_eval": {
+      "input": "data\\splits\\primary_real_source\\dev_eval.jsonl",
+      "output": "data\\stress_sets\\abstain_source_missing\\dev_eval.jsonl",
+      "rows": 314,
+      "gold_actions": {
+        "abstain": 314
+      },
+      "original_gold_actions": {
+        "partial": 143,
+        "full": 156,
+        "conflict": 15
+      }
+    },
+    "test_eval": {
+      "input": "data\\splits\\primary_real_source\\test_eval.jsonl",
+      "output": "data\\stress_sets\\abstain_source_missing\\test_eval.jsonl",
+      "rows": 319,
+      "gold_actions": {
+        "abstain": 319
+      },
+      "original_gold_actions": {
+        "partial": 112,
+        "full": 187,
+        "conflict": 20
+      }
+    }
+  }
+}

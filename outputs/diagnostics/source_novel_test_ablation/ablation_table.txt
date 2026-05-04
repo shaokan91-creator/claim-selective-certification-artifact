@@ -1,0 +1,20 @@
+================================================================================
+ABLATION STUDY RESULTS
+================================================================================
+
+Configuration                      UCCR      PAU       F1      Acc
+--------------------------------------------------------------------------------
+1_retrieval_only                 0.0000   1.0000   0.9388   0.3974
+2_plus_decomposer                0.0000   1.0000   0.9388   0.3974
+3_plus_heuristic_relation        0.1923   1.0000   0.9388   0.3974
+3b_plus_learned_relation         0.3077   1.0000   0.9388   0.3974
+4_plus_threshold_selector        0.0000   0.9420   0.9420   0.5256
+5_full_risk_calibrated           0.0000   1.0000   0.9583   0.7692
+5b_full_with_learned             0.0000   0.9565   0.9296   0.5769
+================================================================================
+
+Legend:
+  UCCR = Unsupported Critical Claim Rate (lower is better)
+  PAU  = Partial Answer Utility (higher is better)
+  F1   = Claim-level F1 score
+  Acc  = Action-level accuracy

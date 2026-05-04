@@ -1,0 +1,44 @@
+﻿{
+  "verdict": "PASS",
+  "input_paths": {
+    "train": "data/splits_candidates/r009_real_source_mainline_v1/train.jsonl",
+    "dev_eval": "data/splits_candidates/r009_real_source_mainline_v1/dev_eval.jsonl",
+    "test_eval": "data/splits_candidates/r009_real_source_mainline_v1/test_eval.jsonl"
+  },
+  "split_stats": {
+    "train": {
+      "rows": 1470,
+      "unique_signatures": 1470,
+      "duplicate_signatures": 0,
+      "duplicate_examples": []
+    },
+    "dev_eval": {
+      "rows": 314,
+      "unique_signatures": 314,
+      "duplicate_signatures": 0,
+      "duplicate_examples": []
+    },
+    "test_eval": {
+      "rows": 319,
+      "unique_signatures": 319,
+      "duplicate_signatures": 0,
+      "duplicate_examples": []
+    }
+  },
+  "overlap": {
+    "train__vs__dev_eval": {
+      "shared_signature_count": 0,
+      "examples": []
+    },
+    "train__vs__test_eval": {
+      "shared_signature_count": 0,
+      "examples": []
+    },
+    "dev_eval__vs__test_eval": {
+      "shared_signature_count": 0,
+      "examples": []
+    }
+  },
+  "warnings": [],
+  "failures": []
+}

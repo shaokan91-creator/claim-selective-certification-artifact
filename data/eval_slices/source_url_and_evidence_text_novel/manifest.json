@@ -1,0 +1,75 @@
+{
+  "name": "source_url_and_evidence_text_novel",
+  "description": "Derived source-novel boundary slice from the primary real-source-only split.",
+  "source_split_dir": "data/splits/primary_real_source",
+  "selection_rule": "Evaluation rows whose normalized source_url and evidence_text are both absent from train.",
+  "role": "boundary evaluation only; not a replacement for the primary split or a full source-disjoint benchmark",
+  "counts": {
+    "train_reference": 1470,
+    "dev_eval": 82,
+    "test_eval": 78
+  },
+  "expected_counts": {
+    "dev_eval": 82,
+    "test_eval": 78
+  },
+  "sha256": {
+    "dev_eval": "02e6eb16d8ea08aef6f63f58a7be18ce5d367efdf1e623d74cdd01f8248e39cf",
+    "test_eval": "6c3d1e3c0075792dce055a210064c6b018603b5bb538423b4b0d8c08db0e5fc2"
+  },
+  "duplicates": {
+    "dev_eval_signature_duplicates": 0,
+    "test_eval_signature_duplicates": 0
+  },
+  "distributions": {
+    "dev_eval": {
+      "source_type": {
+        "pubmed_literature": 37,
+        "pubmedqa": 29,
+        "fda_faers": 16
+      },
+      "gold_action": {
+        "partial": 46,
+        "full": 32,
+        "conflict": 4
+      },
+      "claim_type": {
+        "adverse_reaction": 6,
+        "indication": 29,
+        "interaction": 4,
+        "pregnancy": 6,
+        "serious_adverse_reaction": 8,
+        "lactation": 3,
+        "drug_efficacy": 5,
+        "special_population": 8,
+        "dosage_adjustment": 8,
+        "adverse_reaction_specific": 3,
+        "adverse_reaction_frequency": 2
+      }
+    },
+    "test_eval": {
+      "source_type": {
+        "pubmedqa": 31,
+        "pubmed_literature": 38,
+        "fda_faers": 9
+      },
+      "gold_action": {
+        "full": 31,
+        "conflict": 9,
+        "partial": 38
+      },
+      "claim_type": {
+        "indication": 31,
+        "special_population": 9,
+        "lactation": 5,
+        "serious_adverse_reaction": 8,
+        "interaction": 5,
+        "dosage_adjustment": 5,
+        "adverse_reaction": 6,
+        "pregnancy": 4,
+        "drug_efficacy": 4,
+        "adverse_reaction_frequency": 1
+      }
+    }
+  }
+}

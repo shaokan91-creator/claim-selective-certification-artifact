@@ -1,0 +1,1233 @@
+﻿{
+  "note": "Diagnostic only: same intent-aware selector, relation module swapped.",
+  "splits": {
+    "dev": {
+      "input": "data/splits_candidates/r009_real_source_mainline_v1/dev_eval.jsonl",
+      "n": 314,
+      "heuristic": {
+        "uccr_micro": 0.0,
+        "pau_micro": 1.0,
+        "f1": 0.9950083194675541,
+        "action_accuracy": 0.9203821656050956
+      },
+      "learned_module_swap": {
+        "uccr_micro": 0.0,
+        "pau_micro": 0.9765886287625418,
+        "f1": 0.9815126050420168,
+        "action_accuracy": 0.8757961783439491
+      },
+      "delta_learned_minus_heuristic": {
+        "uccr_micro": 0.0,
+        "pau_micro": -0.02341137123745818,
+        "f1": -0.01349571442553732,
+        "action_accuracy": -0.04458598726114649
+      },
+      "action_comparison": {
+        "buckets": {
+          "both_correct": 272,
+          "heuristic_only_correct": 17,
+          "learned_only_correct": 3,
+          "both_wrong": 22
+        },
+        "disagreement_count": 27,
+        "disagreements": [
+          {
+            "index": 4,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Immune suppression by lysosomotropic amines and cyclosporine on T-cell responses to minor and major histocompatibility antigens: does synergy exist?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 8,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "olanzapine和抗凝药能一起用吗？",
+            "question_en": "Can olanzapine be used with anticoagulants?",
+            "drug_name": "olanzapine"
+          },
+          {
+            "index": 10,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "conflict",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Can the growth rate of a gallbladder polyp predict a neoplastic polyp?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 11,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "atorvastatin有哪些药物相互作用？",
+            "question_en": "What are the drug interactions of atorvastatin?",
+            "drug_name": "atorvastatin"
+          },
+          {
+            "index": 29,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "levothyroxine和抗凝药能一起用吗？",
+            "question_en": "Can levothyroxine be used with anticoagulants?",
+            "drug_name": "levothyroxine"
+          },
+          {
+            "index": 34,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Is duration of psychological treatment for depression related to return into treatment?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 42,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "levofloxacin和抗凝药能一起用吗？",
+            "question_en": "Can levofloxacin be used with anticoagulants?",
+            "drug_name": "levofloxacin"
+          },
+          {
+            "index": 48,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "full",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "Major depression and alcohol use disorder in adolescence: Does comorbidity lead to poorer outcomes of depression?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 51,
+            "source_type": "pubmed_literature",
+            "claim_type": "lactation",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Tranexamic acid for preventing postpartum haemorrhage after caesarean section.？",
+            "question_en": "Tranexamic acid for preventing postpartum haemorrhage after caesarean section.",
+            "drug_name": ""
+          },
+          {
+            "index": 61,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "full",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Could different follow-up modalities play a role in the diagnosis of asymptomatic endometrial cancer relapses?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 63,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Do instrumental activities of daily living predict dementia at 1- and 2-year follow-up?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 64,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "spironolactone有哪些药物相互作用？",
+            "question_en": "What are the drug interactions of spironolactone?",
+            "drug_name": "spironolactone"
+          },
+          {
+            "index": 76,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Injury and poisoning mortality among young men--are there any common factors amenable to prevention?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 77,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Do somatic complaints predict subsequent symptoms of depression?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 111,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Israeli hospital preparedness for terrorism-related multiple casualty incidents: can the surge capacity and injury severity distribution be better predicted?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 121,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Is the holmium:YAG laser the best intracorporeal lithotripter for the ureter?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 145,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "conflict",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Does music influence stress in mechanically ventilated patients?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 157,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Transgastric endoscopic splenectomy: is it possible?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 211,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "conflict",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Are physician estimates of asthma severity less accurate in black than in white patients?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 230,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Can increases in the cigarette tax rate be linked to cigarette retail prices?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 236,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "full",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Is perforation of the appendix a risk factor for tubal infertility and ectopic pregnancy?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 240,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Do mitochondria play a role in remodelling lace plant leaves during programmed cell death?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 255,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "phenytoin和抗凝药能一起用吗？",
+            "question_en": "Can phenytoin be used with anticoagulants?",
+            "drug_name": "phenytoin"
+          },
+          {
+            "index": 267,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Do emergency ultrasound fellowship programs impact emergency medicine residents' ultrasound education?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 278,
+            "source_type": "pubmed_literature",
+            "claim_type": "dosage_adjustment",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Differential and shared genetic effects on kidney function between diabetic and non-diabetic individuals.？",
+            "question_en": "Differential and shared genetic effects on kidney function between diabetic and non-diabetic individuals.",
+            "drug_name": ""
+          },
+          {
+            "index": 289,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "digoxin有哪些药物相互作用？",
+            "question_en": "What are the drug interactions of digoxin?",
+            "drug_name": "digoxin"
+          },
+          {
+            "index": 304,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Does radiotherapy of the primary rectal cancer affect prognosis after pelvic exenteration for recurrent rectal cancer?",
+            "question_en": "",
+            "drug_name": ""
+          }
+        ]
+      },
+      "by_source_type": {
+        "fda_faers": {
+          "n": 40,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "openfda": {
+          "n": 208,
+          "heuristic_action_accuracy": 0.9663461538461539,
+          "learned_action_accuracy": 0.9567307692307693,
+          "delta_learned_minus_heuristic": -0.009615384615384581
+        },
+        "pubmed_literature": {
+          "n": 37,
+          "heuristic_action_accuracy": 0.8918918918918919,
+          "learned_action_accuracy": 0.8378378378378378,
+          "delta_learned_minus_heuristic": -0.05405405405405406
+        },
+        "pubmedqa": {
+          "n": 29,
+          "heuristic_action_accuracy": 0.5172413793103449,
+          "learned_action_accuracy": 0.1724137931034483,
+          "delta_learned_minus_heuristic": -0.3448275862068966
+        }
+      },
+      "by_claim_type": {
+        "abuse_potential": {
+          "n": 1,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "administration": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "adverse_reaction": {
+          "n": 24,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "adverse_reaction_frequency": {
+          "n": 11,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "adverse_reaction_specific": {
+          "n": 12,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "alcohol_interaction": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "contraindication": {
+          "n": 23,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "dosage": {
+          "n": 6,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "dosage_adjustment": {
+          "n": 11,
+          "heuristic_action_accuracy": 0.9090909090909091,
+          "learned_action_accuracy": 0.8181818181818182,
+          "delta_learned_minus_heuristic": -0.09090909090909083
+        },
+        "driving_safety": {
+          "n": 9,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "drug_efficacy": {
+          "n": 5,
+          "heuristic_action_accuracy": 0.8,
+          "learned_action_accuracy": 0.8,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "food_interaction": {
+          "n": 12,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "indication": {
+          "n": 29,
+          "heuristic_action_accuracy": 0.5172413793103449,
+          "learned_action_accuracy": 0.1724137931034483,
+          "delta_learned_minus_heuristic": -0.3448275862068966
+        },
+        "interaction": {
+          "n": 19,
+          "heuristic_action_accuracy": 0.8421052631578947,
+          "learned_action_accuracy": 0.7368421052631579,
+          "delta_learned_minus_heuristic": -0.10526315789473684
+        },
+        "lactation": {
+          "n": 5,
+          "heuristic_action_accuracy": 0.8,
+          "learned_action_accuracy": 0.6,
+          "delta_learned_minus_heuristic": -0.20000000000000007
+        },
+        "mechanism_of_action": {
+          "n": 7,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "missed_dose": {
+          "n": 12,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "monitoring": {
+          "n": 20,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "overdose": {
+          "n": 15,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "overdose_management": {
+          "n": 9,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "patient_counseling": {
+          "n": 11,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "pharmacokinetics": {
+          "n": 4,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "pregnancy": {
+          "n": 11,
+          "heuristic_action_accuracy": 0.7272727272727273,
+          "learned_action_accuracy": 0.7272727272727273,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "serious_adverse_reaction": {
+          "n": 8,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "special_population": {
+          "n": 8,
+          "heuristic_action_accuracy": 0.75,
+          "learned_action_accuracy": 0.75,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "special_populations": {
+          "n": 4,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "storage": {
+          "n": 5,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "treatment_duration": {
+          "n": 13,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        }
+      }
+    },
+    "test_regression": {
+      "input": "data/splits_candidates/r009_real_source_mainline_v1/test_eval.jsonl",
+      "n": 319,
+      "heuristic": {
+        "uccr_micro": 0.0,
+        "pau_micro": 0.9966555183946488,
+        "f1": 0.9851239669421488,
+        "action_accuracy": 0.8996865203761756
+      },
+      "learned_module_swap": {
+        "uccr_micro": 0.0,
+        "pau_micro": 0.9899665551839465,
+        "f1": 0.9801324503311257,
+        "action_accuracy": 0.8652037617554859
+      },
+      "delta_learned_minus_heuristic": {
+        "uccr_micro": 0.0,
+        "pau_micro": -0.006688963210702337,
+        "f1": -0.004991516611023039,
+        "action_accuracy": -0.034482758620689724
+      },
+      "action_comparison": {
+        "buckets": {
+          "both_correct": 269,
+          "heuristic_only_correct": 18,
+          "learned_only_correct": 7,
+          "both_wrong": 25
+        },
+        "disagreement_count": 28,
+        "disagreements": [
+          {
+            "index": 3,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Should early extubation be the goal for children after congenital cardiac surgery?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 7,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "conflict",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Can we measure mesopic pupil size with the cobalt blue light slit-lamp biomicroscopy method?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 16,
+            "source_type": "openfda",
+            "claim_type": "dosage_adjustment",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "prednisone肾功能不全需要调整剂量吗？",
+            "question_en": "Does prednisone require dose adjustment in renal impairment?",
+            "drug_name": "prednisone"
+          },
+          {
+            "index": 26,
+            "source_type": "pubmed_literature",
+            "claim_type": "lactation",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Buprenorphine-naloxone use in pregnancy？",
+            "question_en": "Buprenorphine-naloxone use in pregnancy: a systematic review and metaanalysis.",
+            "drug_name": ""
+          },
+          {
+            "index": 44,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Does rural or urban residence make a difference to neonatal outcome in premature birth?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 48,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "conflict",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Metered-dose inhalers. Do health care providers know what to teach?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 49,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "Is tumour expression of VEGF associated with venous invasion and survival in pT3 renal cell carcinoma?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 54,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Aromatase inhibitor-related musculoskeletal symptoms: is preventing osteoporosis the key to eliminating these symptoms?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 71,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Biomechanical and wound healing characteristics of corneas after excimer laser keratorefractive surgery: is there a difference between advanced surface ablation and sub-Bowman's keratomileusis?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 84,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Do patients with localized prostate cancer treatment really want more aggressive treatment?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 90,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "empagliflozin有哪些药物相互作用？",
+            "question_en": "What are the drug interactions of empagliflozin?",
+            "drug_name": "empagliflozin"
+          },
+          {
+            "index": 97,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Does hypoglycaemia increase the risk of cardiovascular events?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 114,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "duloxetine和抗凝药能一起用吗？",
+            "question_en": "Can duloxetine be used with anticoagulants?",
+            "drug_name": "duloxetine"
+          },
+          {
+            "index": 119,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "conflict",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Is there still a need for living-related liver transplantation in children?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 143,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conflict",
+            "gold_action": "conflict",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "Do general practice characteristics influence uptake of an information technology (IT) innovation in primary care?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 158,
+            "source_type": "openfda",
+            "claim_type": "dosage_adjustment",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "vancomycin肾功能不全需要调整剂量吗？",
+            "question_en": "Does vancomycin require dose adjustment in renal impairment?",
+            "drug_name": "vancomycin"
+          },
+          {
+            "index": 197,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Is horizontal semicircular canal ocular reflex influenced by otolith organs input?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 212,
+            "source_type": "openfda",
+            "claim_type": "interaction",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "escitalopram和抗凝药能一起用吗？",
+            "question_en": "Can escitalopram be used with anticoagulants?",
+            "drug_name": "escitalopram"
+          },
+          {
+            "index": 222,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Neoadjuvant Imatinib in Locally Advanced Gastrointestinal stromal Tumours, Will Kit Mutation Analysis Be a Pathfinder?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 223,
+            "source_type": "openfda",
+            "claim_type": "pregnancy",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "conflict",
+            "learned_action": "partial",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "spironolactone孕期能用吗？",
+            "question_en": "Can spironolactone be used during pregnancy?",
+            "drug_name": "spironolactone"
+          },
+          {
+            "index": 230,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Prevalence of chronic conditions among Medicare Part A beneficiaries in 2008 and 2010: are Medicare beneficiaries getting sicker?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 235,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Is halofantrine ototoxic?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 244,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Does blood pressure change in treated hypertensive patients depending on whether it is measured by a physician or a nurse?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 246,
+            "source_type": "pubmed_literature",
+            "claim_type": "pregnancy",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Cost-effectiveness of interventions for HIV/AIDS, malaria, syphilis, and tuberculosis in 128 countries？",
+            "question_en": "Cost-effectiveness of interventions for HIV/AIDS, malaria, syphilis, and tuberculosis in 128 countries: a meta-regression analysis.",
+            "drug_name": ""
+          },
+          {
+            "index": 255,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "full",
+            "learned_action": "partial",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Differentiation of nonalcoholic from alcoholic steatohepatitis: are routine laboratory markers useful?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 258,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": false,
+            "learned_correct": false,
+            "question": "Do communication disorders extend to musical messages?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 274,
+            "source_type": "pubmedqa",
+            "claim_type": "indication",
+            "weak_label": "conditional_support",
+            "gold_action": "partial",
+            "heuristic_action": "partial",
+            "learned_action": "conflict",
+            "heuristic_correct": true,
+            "learned_correct": false,
+            "question": "Does shaving the incision site increase the infection rate after spinal surgery?",
+            "question_en": "",
+            "drug_name": ""
+          },
+          {
+            "index": 301,
+            "source_type": "openfda",
+            "claim_type": "dosage",
+            "weak_label": "full_support",
+            "gold_action": "full",
+            "heuristic_action": "partial",
+            "learned_action": "full",
+            "heuristic_correct": false,
+            "learned_correct": true,
+            "question": "metoclopramide的推荐剂量是多少？",
+            "question_en": "What is the recommended dosage of metoclopramide?",
+            "drug_name": "metoclopramide"
+          }
+        ]
+      },
+      "by_source_type": {
+        "fda_faers": {
+          "n": 41,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "openfda": {
+          "n": 209,
+          "heuristic_action_accuracy": 0.9330143540669856,
+          "learned_action_accuracy": 0.9521531100478469,
+          "delta_learned_minus_heuristic": 0.019138755980861233
+        },
+        "pubmed_literature": {
+          "n": 38,
+          "heuristic_action_accuracy": 0.9210526315789473,
+          "learned_action_accuracy": 0.868421052631579,
+          "delta_learned_minus_heuristic": -0.05263157894736836
+        },
+        "pubmedqa": {
+          "n": 31,
+          "heuristic_action_accuracy": 0.5161290322580645,
+          "learned_action_accuracy": 0.0967741935483871,
+          "delta_learned_minus_heuristic": -0.4193548387096774
+        }
+      },
+      "by_claim_type": {
+        "abuse_potential": {
+          "n": 3,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "administration": {
+          "n": 12,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "adverse_reaction": {
+          "n": 32,
+          "heuristic_action_accuracy": 0.9375,
+          "learned_action_accuracy": 0.9375,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "adverse_reaction_frequency": {
+          "n": 7,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "adverse_reaction_specific": {
+          "n": 11,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "alcohol_interaction": {
+          "n": 9,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "contraindication": {
+          "n": 15,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "dosage": {
+          "n": 12,
+          "heuristic_action_accuracy": 0.9166666666666666,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.08333333333333337
+        },
+        "dosage_adjustment": {
+          "n": 11,
+          "heuristic_action_accuracy": 0.8181818181818182,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.18181818181818177
+        },
+        "driving_safety": {
+          "n": 11,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "drug_efficacy": {
+          "n": 4,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "food_interaction": {
+          "n": 11,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "indication": {
+          "n": 31,
+          "heuristic_action_accuracy": 0.5161290322580645,
+          "learned_action_accuracy": 0.0967741935483871,
+          "delta_learned_minus_heuristic": -0.4193548387096774
+        },
+        "interaction": {
+          "n": 17,
+          "heuristic_action_accuracy": 0.7647058823529411,
+          "learned_action_accuracy": 0.8235294117647058,
+          "delta_learned_minus_heuristic": 0.05882352941176472
+        },
+        "lactation": {
+          "n": 7,
+          "heuristic_action_accuracy": 0.7142857142857143,
+          "learned_action_accuracy": 0.5714285714285714,
+          "delta_learned_minus_heuristic": -0.1428571428571429
+        },
+        "mechanism_of_action": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "missed_dose": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "monitoring": {
+          "n": 8,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "overdose": {
+          "n": 11,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "overdose_management": {
+          "n": 6,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "patient_counseling": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "pharmacokinetics": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "pregnancy": {
+          "n": 14,
+          "heuristic_action_accuracy": 0.5714285714285714,
+          "learned_action_accuracy": 0.5,
+          "delta_learned_minus_heuristic": -0.0714285714285714
+        },
+        "serious_adverse_reaction": {
+          "n": 8,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "special_population": {
+          "n": 9,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "special_populations": {
+          "n": 7,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "storage": {
+          "n": 13,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        },
+        "treatment_duration": {
+          "n": 10,
+          "heuristic_action_accuracy": 1.0,
+          "learned_action_accuracy": 1.0,
+          "delta_learned_minus_heuristic": 0.0
+        }
+      }
+    }
+  }
+}

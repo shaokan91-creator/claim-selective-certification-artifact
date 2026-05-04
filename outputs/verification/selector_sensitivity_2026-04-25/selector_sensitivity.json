@@ -1,0 +1,654 @@
+{
+  "split_dir": "data/splits_candidates/r009_real_source_mainline_v1",
+  "note": "One-at-a-time threshold perturbations; not used for tuning.",
+  "rows": [
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:base",
+      "changed_threshold": "base",
+      "delta": 0.0,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5222929936305732
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:support-0.05",
+      "changed_threshold": "support",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.3,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5222929936305732
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:support+0.05",
+      "changed_threshold": "support",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.39999999999999997,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5191082802547771
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:conflict-0.05",
+      "changed_threshold": "conflict",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.5,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9651741293532339,
+      "action_accuracy": 0.5222929936305732
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:conflict+0.05",
+      "changed_threshold": "conflict",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.6000000000000001,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5222929936305732
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:condition_limited-0.05",
+      "changed_threshold": "condition_limited",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.25,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5222929936305732
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:condition_limited+0.05",
+      "changed_threshold": "condition_limited",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.8160535117056856,
+      "f1": 0.8776978417266186,
+      "action_accuracy": 0.40764331210191085
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:limitation-0.05",
+      "changed_threshold": "limitation",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.2,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5318471337579618
+    },
+    {
+      "split": "Dev",
+      "family": "threshold-only",
+      "variant": "threshold-only:limitation+0.05",
+      "changed_threshold": "limitation",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.3,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9933110367892977,
+      "f1": 0.9753694581280788,
+      "action_accuracy": 0.5286624203821656
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:base",
+      "changed_threshold": "base",
+      "delta": 0.0,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:support-0.05",
+      "changed_threshold": "support",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.4,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:support+0.05",
+      "changed_threshold": "support",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.5,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:conflict-0.05",
+      "changed_threshold": "conflict",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.45,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:conflict+0.05",
+      "changed_threshold": "conflict",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.55,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:condition_limited-0.05",
+      "changed_threshold": "condition_limited",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:condition_limited+0.05",
+      "changed_threshold": "condition_limited",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.39999999999999997,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:limitation-0.05",
+      "changed_threshold": "limitation",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.2,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Dev",
+      "family": "full selector",
+      "variant": "full:limitation+0.05",
+      "changed_threshold": "limitation",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.3,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 1.0,
+      "f1": 0.9950083194675541,
+      "action_accuracy": 0.9203821656050956
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:base",
+      "changed_threshold": "base",
+      "delta": 0.0,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.5517241379310345
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:support-0.05",
+      "changed_threshold": "support",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.3,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.5517241379310345
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:support+0.05",
+      "changed_threshold": "support",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.39999999999999997,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.54858934169279
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:conflict-0.05",
+      "changed_threshold": "conflict",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.5,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9632107023411371,
+      "f1": 0.9568106312292358,
+      "action_accuracy": 0.5517241379310345
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:conflict+0.05",
+      "changed_threshold": "conflict",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.6000000000000001,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.5517241379310345
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:condition_limited-0.05",
+      "changed_threshold": "condition_limited",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.25,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.5517241379310345
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:condition_limited+0.05",
+      "changed_threshold": "condition_limited",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.8093645484949833,
+      "f1": 0.8720720720720722,
+      "action_accuracy": 0.4670846394984326
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:limitation-0.05",
+      "changed_threshold": "limitation",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.2,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.5517241379310345
+    },
+    {
+      "split": "Test regression",
+      "family": "threshold-only",
+      "variant": "threshold-only:limitation+0.05",
+      "changed_threshold": "limitation",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.35,
+        "conflict": 0.55,
+        "condition_limited": 0.3,
+        "limitation": 0.3,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9732441471571907,
+      "f1": 0.9619834710743802,
+      "action_accuracy": 0.567398119122257
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:base",
+      "changed_threshold": "base",
+      "delta": 0.0,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:support-0.05",
+      "changed_threshold": "support",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.4,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:support+0.05",
+      "changed_threshold": "support",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.5,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:conflict-0.05",
+      "changed_threshold": "conflict",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.45,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:conflict+0.05",
+      "changed_threshold": "conflict",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.55,
+        "condition_limited": 0.35,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:condition_limited-0.05",
+      "changed_threshold": "condition_limited",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.3,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:condition_limited+0.05",
+      "changed_threshold": "condition_limited",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.39999999999999997,
+        "limitation": 0.25,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:limitation-0.05",
+      "changed_threshold": "limitation",
+      "delta": -0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.2,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    },
+    {
+      "split": "Test regression",
+      "family": "full selector",
+      "variant": "full:limitation+0.05",
+      "changed_threshold": "limitation",
+      "delta": 0.05,
+      "thresholds": {
+        "support": 0.45,
+        "conflict": 0.5,
+        "condition_limited": 0.35,
+        "limitation": 0.3,
+        "soft_conflict": 0.35
+      },
+      "uccr": 0.0,
+      "pau": 0.9966555183946488,
+      "f1": 0.9851239669421488,
+      "action_accuracy": 0.8996865203761756
+    }
+  ]
+}
