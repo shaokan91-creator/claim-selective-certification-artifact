@@ -24,7 +24,7 @@
   "name": "Anonymous Claim-Selective Certification Evaluation Artifact",
   "alternateName": "Claim-selective certification weak-label evaluation splits",
   "description": "An anonymized supplemental metadata record for the claim-selective certification evaluation artifact. The package contains a primary real-source-only split, a derived source/evidence-novel boundary slice, counterfactual abstain stress slices, synthetic stress slices, code, diagnostics, and reproduction commands used to evaluate the paper's claims.",
-  "version": "submission-anonymous-2026-05-04",
+  "version": "1.0.0",
   "dateModified": "2026-05-04",
   "inLanguage": [
     "en",
@@ -239,22 +239,20 @@
     },
     {
       "@type": "cr:RecordSet",
-      "name": "primary_real_source_eval",
-      "description": "Development and test evaluation records with weak-label gold actions, claim certificates, and evidence pools.",
-      "fileSet": [
-        {
-          "@id": "primary_dev_eval_jsonl"
-        },
-        {
-          "@id": "primary_test_eval_jsonl"
-        }
-      ],
+      "name": "primary_real_source_dev_eval",
+      "description": "Development evaluation records with weak-label gold actions, claim certificates, and evidence pools.",
+      "fileSet": {
+        "@id": "primary_dev_eval_jsonl"
+      },
       "field": [
         {
           "@type": "cr:Field",
           "name": "question",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_dev_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.question"
             }
@@ -263,67 +261,77 @@
         {
           "@type": "cr:Field",
           "name": "gold_action",
-          "description": "Weak-label-derived action in the full/partial/conflict/abstain space.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_dev_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.gold_action"
             }
-          }
+          },
+          "description": "Weak-label-derived action in the full/partial/conflict/abstain space."
         },
         {
           "@type": "cr:Field",
           "name": "gold_claims",
-          "description": "Weak-label claim records used to compute certificate metrics.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_dev_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.gold_claims"
             }
-          }
+          },
+          "description": "Weak-label claim records used to compute certificate metrics."
         },
         {
           "@type": "cr:Field",
           "name": "evidence_pool",
-          "description": "Evidence candidates available to the selector.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_dev_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.evidence_pool"
             }
-          }
+          },
+          "description": "Evidence candidates available to the selector."
         },
         {
           "@type": "cr:Field",
           "name": "trust_certificate",
-          "description": "Certificate record for weak-label evaluation.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_dev_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.trust_certificate"
             }
-          }
+          },
+          "description": "Certificate record for weak-label evaluation."
         }
       ]
     },
     {
       "@type": "cr:RecordSet",
-      "name": "source_evidence_novel_eval",
-      "description": "Derived boundary evaluation records selected from primary dev/test rows whose source URL and evidence text are both absent from training.",
-      "fileSet": [
-        {
-          "@id": "source_novel_dev_jsonl"
-        },
-        {
-          "@id": "source_novel_test_jsonl"
-        }
-      ],
+      "name": "primary_real_source_test_eval",
+      "description": "Test evaluation records with weak-label gold actions, claim certificates, and evidence pools.",
+      "fileSet": {
+        "@id": "primary_test_eval_jsonl"
+      },
       "field": [
         {
           "@type": "cr:Field",
           "name": "question",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_test_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.question"
             }
@@ -332,53 +340,223 @@
         {
           "@type": "cr:Field",
           "name": "gold_action",
-          "description": "Weak-label-derived action in the full/partial/conflict/abstain space.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "primary_test_eval_jsonl"
+            },
             "extract": {
               "jsonPath": "$.gold_action"
             }
+          },
+          "description": "Weak-label-derived action in the full/partial/conflict/abstain space."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "gold_claims",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_test_eval_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.gold_claims"
+            }
+          },
+          "description": "Weak-label claim records used to compute certificate metrics."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "evidence_pool",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_test_eval_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.evidence_pool"
+            }
+          },
+          "description": "Evidence candidates available to the selector."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "trust_certificate",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "primary_test_eval_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.trust_certificate"
+            }
+          },
+          "description": "Certificate record for weak-label evaluation."
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "name": "source_evidence_novel_dev_eval",
+      "description": "Derived boundary dev evaluation records selected from primary dev rows whose source URL and evidence text are both absent from training.",
+      "fileSet": {
+        "@id": "source_novel_dev_jsonl"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "question",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_dev_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.question"
+            }
           }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "gold_action",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_dev_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.gold_action"
+            }
+          },
+          "description": "Weak-label-derived action in the full/partial/conflict/abstain space."
         },
         {
           "@type": "cr:Field",
           "name": "source_url",
-          "description": "Source URL used to define source novelty against the training split.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "source_novel_dev_jsonl"
+            },
             "extract": {
               "jsonPath": "$.source_url"
             }
-          }
+          },
+          "description": "Source URL used to define source novelty against the training split."
         },
         {
           "@type": "cr:Field",
           "name": "evidence_text",
-          "description": "Evidence text used to define evidence novelty against the training split.",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "source_novel_dev_jsonl"
+            },
             "extract": {
               "jsonPath": "$.evidence_text"
+            }
+          },
+          "description": "Evidence text used to define evidence novelty against the training split."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_type",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_dev_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.source_type"
+            }
+          },
+          "description": "Public source family for slice diagnostics."
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "name": "source_evidence_novel_test_eval",
+      "description": "Derived boundary test evaluation records selected from primary test rows whose source URL and evidence text are both absent from training.",
+      "fileSet": {
+        "@id": "source_novel_test_jsonl"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "question",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_test_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.question"
             }
           }
         },
         {
           "@type": "cr:Field",
-          "name": "source_type",
-          "description": "Public source family for slice diagnostics.",
+          "name": "gold_action",
           "dataType": "sc:Text",
           "source": {
+            "fileObject": {
+              "@id": "source_novel_test_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.gold_action"
+            }
+          },
+          "description": "Weak-label-derived action in the full/partial/conflict/abstain space."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_url",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_test_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.source_url"
+            }
+          },
+          "description": "Source URL used to define source novelty against the training split."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "evidence_text",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_test_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.evidence_text"
+            }
+          },
+          "description": "Evidence text used to define evidence novelty against the training split."
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_type",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "source_novel_test_jsonl"
+            },
             "extract": {
               "jsonPath": "$.source_type"
             }
-          }
+          },
+          "description": "Public source family for slice diagnostics."
         }
       ]
     }
   ],
   "rai:dataCollection": "The primary real-source-only split is assembled from public medical QA and regulatory/literature sources, with synthetic examples removed from train/dev/test and retained only as separate stress slices.",
   "rai:dataCollectionType": "Public-source reuse and weak-label construction; no new human-subject collection.",
-  "rai:dataCollectionTimeFrame": "Primary source extraction and packaging were performed in April 2026.",
+  "rai:dataCollectionTimeFrame": "2026-04-30",
   "rai:dataPreprocessingProtocol": "Records were normalized into JSONL, deduplicated by sample signature, split into primary real-source-only train/dev/test files, and evaluated under a shared weak-label certificate protocol.",
   "rai:dataAnnotationProtocol": "Labels are construction-derived weak labels from source metadata, evidence text, claim skeletons, and deterministic mapping rules. They are not expert clinical annotations.",
   "rai:dataAnnotationAnalysis": "The paper reports shortcut controls, source-overlap audits, a derived source/evidence-novel boundary holdout, bootstrap intervals, and duplicate checks to characterize label-policy coupling and split reuse.",
@@ -388,5 +566,8 @@
   "rai:dataLimitations": "Weak labels are not clinical ground truth; the primary split is a same-source-family protocol evaluation, not a source-disjoint benchmark; the source/evidence-novel holdout is derived from primary evaluation rows rather than independently resampled; dev/test contain no gold abstain cases, so abstention is tested only through counterfactual source-missing interface-completeness stress under complete evidence removal; PubMedQA-style abstract judgments remain difficult.",
   "rai:dataUseCases": "Research on claim-selective RAG evaluation, certificate metrics, action calibration, and diagnostic baselines. Not intended for clinical decision support or deployment.",
   "rai:dataSocialImpact": "The artifact supports transparency for high-stakes QA evaluation by exposing unsupported-claim risk, retained utility, action behavior, source overlap, and shortcut diagnostics.",
-  "rai:dataReleaseMaintenance": "Anonymous submission package with a curated reviewer-facing whitelist; final public hosting URL, license aggregation, and any platform-generated Croissant metadata should be reconciled before camera-ready release."
+  "rai:dataReleaseMaintenance": "Anonymous submission package with a curated reviewer-facing whitelist; final public hosting URL, license aggregation, and any platform-generated Croissant metadata should be reconciled before camera-ready release.",
+  "datePublished": "2026-05-04",
+  "citeAs": "Anonymous submission, 2026. Claim-Selective Certification for High-Risk Medical Retrieval-Augmented Generation.",
+  "rai:hasSyntheticData": true
 }
